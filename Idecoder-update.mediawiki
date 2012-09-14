@@ -1,7 +1,7 @@
-===This page explains the IDecoder update procedures===
-iDecoder Manual
+==This page explains the IDecoder update procedures==
 
-    Fetching New Data
+
+    ===Fetching New Data===
         Affymetrix
         CodeLink
         Custom Arrays
@@ -11,7 +11,7 @@ iDecoder Manual
         NCBI
         RGD
         SwissProt 
-    Parsing Input Files
+    ===Parsing Input Files===
         Adding New Parsers
         Layout of the CodeLink file 
     Loading Data into Identifier Tables
@@ -22,10 +22,36 @@ Top
 Fetching New Data
 
     Data files should be downloaded onto stan and parsed there
-    Prior to 5/26/06, there were 1,866,625 records in the identifiers table and 3,614,678 records in identifier_links
-    After the update on 5/26/06, there were 2,115,668 records in the identifiers table and 4,032,055 records in identifier_links. The load process took 30 minutes to complete.
-    After the update on 10/06/06, there were 2,149,889 records in the identifiers table and 4,032,067 records in identifier_links. The load process took 60 minutes to complete.
-    After the update on 7/19/07, there were 2,551,937 records in the identifiers table and 5,084,356 records in identifier_links. The load process took 33 minutes to complete.
+
+{|border="1" cellpadding="5"
+|-
+! scope="col" | Date
+! scope="col" | Count of IDENTIFIERS
+! scope="col" | Count of IDENTIFIER_LINKS
+|-
+|Prior to 5/26/06
+|1,866,625
+|3,614,678
+|-
+|5/26/06
+|2,115,668
+|4,032,055
+|-
+|10/06/06
+|2,149,889
+|4,032,067
+|-
+|7/19/07
+|2,551,937
+|5,084,356
+|-
+|11/02/07
+|2,669,103
+|5,133,013
+|}
+
+
+
     After the update on 11/02/07, there were 2,669,103 records in the identifiers table and 5,133,013 records in identifier_links. The load process took 24 minutes to complete.
     After the update on 4/08/09, there were 2,732,872 records in the identifiers table and 5,378,805 records in identifier_links. The load process took 19 minutes to complete. It took approximately 3 hours to locate and download the input files.
     After the update on 12/07/09, there were 2,930,543 records in the identifiers table and 5,501,504 records in identifier_links.
