@@ -119,6 +119,6 @@ select (ID_NUMBER,OTHER_ID_NUMBER,IDENTIFIER,OTHER_IDENTIFIER,ORGANISM,CATEGORY,
 from exon_id_step4; 
 </pre>
 
-After this, move the new exon_identifiers table to test and production following the steps in [[Copy Database Tables|Copy-Database-Tables]]
+After this, move the new exon_identifiers table to test and production following the steps in [[Copy Database Tables|Copy Database Tables]]
 
 [[Go back to Database Update Procedures|https://github.com/TabakoffLab/PhenoGen/wiki/Database-Update-Procedures]]
