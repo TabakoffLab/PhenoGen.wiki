@@ -1,25 +1,8 @@
 ==This page explains the IDecoder update procedures==
 
 
-    ===Fetching New Data===
-        Affymetrix
-        CodeLink
-        Custom Arrays
-        Ensembl
-        FlyBase
-        MGI
-        NCBI
-        RGD
-        SwissProt 
-    ===Parsing Input Files===
-        Adding New Parsers
-        Layout of the CodeLink file 
-    Loading Data into Identifier Tables
-    Creating Java Web Start Application 
 
-Top
-
-Fetching New Data
+===Fetching New Data===
 
     Data files should be downloaded onto stan and parsed there
 
@@ -76,7 +59,7 @@ Fetching New Data
         export INPUT_FILES=/Users/smahaffey/iDecoder/InputFiles
         Logon to the production database before downloading the files and run the 'getDistinctArrays.sql' script in /Users/chornbak/cherylh/sql to see the list of arrays currently used by experiments. Double-check with the list below to make sure all chips are included in the list of files to be downloaded.
         in separate windows, vi $WEB/common/siteVersion.jsp and vi $SRC/edu/ucdenver/ccp/iDecoder/file.properties 
-
+====Affymetrix====
     Affymetrix Main Download Page and Mouse Exon Download Page and Rat Exon Download Page
     Note: a login is required to fetch these files. Use chornbak@mindspring.com/affymetrix253
         Download the following files into $INPUT_FILES/Affymetrix:
@@ -98,19 +81,20 @@ Fetching New Data
             Affymetrix GeneChip Rat Genome U34C [RG_U34C] 
         cd $INPUT_FILES/Affymetrix
         unzip \*.zip 
+====CodeLink====
     CodeLink Main Link
     Razvan downloaded and modified these files on April 17, 2006. During the last iDecoder update, these files show a 'Last Modified Date' of March 31, 2006, so use Razvan's file unless these are updated later.
         Download UniSet Mouse I
         Download Mouse Whole Genome
         Download Rat Whole Genome 
-    Custom Arrays
+    ====Custom Arrays====
     During the last iDecoder update, the following custom arrays showed up in the getDistinctArrays list:
         MM_cDNA -- annotation file is /data/miamexpress_datafiles/arrays/ponomarev/array42/mm10_UTxAustin_ADF_annot_10152004.txt
         Mu23k-Compugen-UCHSC 200um spot diam -- annotation file is /data/miamexpress_datafiles/arrays/bhaves/array41/Mu23KMAPV6-200micron_diameter_annot_adf.txt
         Qiagen33k-Operon -- annotation file is /data/miamexpress_datafiles/arrays/bhaves/array102/Qiagen_Mu33KMAPV1_adf_Feb02-06.txt 
     At this time, these chips aren't annotated with iDecoder because we don't support Quality Control or other filtering or statistics programs. As soon as bug number ZZZ-434 is implemented, this section needs to be updated.
-    Ensembl
-        Human data files
+    ====Ensembl====
+        =====Human data files=====
             Go to the Ensembl BioMart Tool page
             Choose Ensembl Genes (Sanger)
             Choose Homo sapiens genes
@@ -123,7 +107,7 @@ Fetching New Data
             Save file to $INPUT_FILES/Ensembl and call it Hs_Ensembl_Genes.csv
             Repeat above steps with Ensembl Transcript ID (instead of Ensembl Gene ID) and save to Hs_Ensembl_Transcripts.csv
             Repeat above steps with only Ensembl Gene ID and Ensembl Transcript ID selected and save as Hs_link_GtoTS.csv 
-        Mouse data files
+        =====Mouse data files=====
             Go to the Ensembl BioMart Tool page
             Choose Ensembl Genes (Sanger)
             Choose Mus Musculus genes
@@ -136,7 +120,7 @@ Fetching New Data
             Save file to $INPUT_FILES/Ensembl and call it Mm_Ensembl_Genes.csv
             Repeat above steps with Ensembl Transcript ID (instead of Ensembl Gene ID) and save to Mm_Ensembl_Transcripts.csv
             Repeat above steps with only Ensembl Gene ID and Ensembl Transcript ID selected and save as Mm_link_GtoTS.csv 
-        Rat data files
+        =====Rat data files=====
             Go to the Ensembl BioMart Tool page
             Choose Ensembl Genes (Sanger)
             Choose Rattus norvegicus genes
@@ -149,12 +133,13 @@ Fetching New Data
             Save file to $INPUT_FILES/Ensembl and call it Rn_Ensembl_Genes.csv
             Repeat above steps with Ensembl Transcript ID (instead of Ensembl Gene ID) and save to Rn_Ensembl_Transcripts.csv
             Repeat above steps with only Ensembl Gene ID and Ensembl Transcript ID selected and save as Rn_link_GtoTS.csv 
+====Other====
     The code for automatically downloading annotation files from FlyBase, MGI, NCBI, RGD, and SwissProt is in a class located here: $SRC/edu/ucdenver/ccp/iDecoder/FileGetter.java. The FlyBase filename will need to be updated -- just go to the FlyBase ftp site, find the most recent file, and change the name in FileGetter.java. Then run ant runFileGetter.
     Either add the gunzip step to the FileGetter.java or unzip the .gz files in each directory. 
 
-Top
 
-Parsing Input Files
+
+===Parsing Input Files===
 
     Parse the files on stan
         cd $SRC/edu/ucdenver/ccp/iDecoder
