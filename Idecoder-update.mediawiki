@@ -51,11 +51,12 @@
 
     Data files should be downloaded onto stan and parsed there
 
-
-    Before starting:
+====Before Starting====
+<pre>
         cp -R /Users/smahaffey/iDecoder/InputFiles /Users/smahaffey/iDecoder/InputFiles_OLD
         cp -R /Users/smahaffey/iDecoder/Output /Users/smahaffey/iDecoder/Output_OLD
         export INPUT_FILES=/Users/smahaffey/iDecoder/InputFiles
+</pre>
         Logon to the production database before downloading the files and run the 'getDistinctArrays.sql' script in /Users/chornbak/cherylh/sql to see the list of arrays currently used by experiments. Double-check with the list below to make sure all chips are included in the list of files to be downloaded.
         in separate windows, vi $WEB/common/siteVersion.jsp and vi $SRC/edu/ucdenver/ccp/iDecoder/file.properties 
 ====Affymetrix====
