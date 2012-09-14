@@ -1,4 +1,12 @@
 === This page describes how to copy tables from dev to test to production using external tables ===
 
+====Basic Idea ====
+To copy  table X from dev to test, for example:
+
+# Create an external table external_X on dev with the data from X.  
+# Copy the dmp file from the EXTERNAL_TABLE_DIR location for dev to the EXTERNAL_TABLE_DIR location for test.  
+# Create an external table external_X on test with the dmp file
+# Backup up X on test
+# Copy the data from  external_X to X on test
 
 [[Database Update Procedures|Go back to Database Update Procedures]]
