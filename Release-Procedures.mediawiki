@@ -4,6 +4,7 @@
 * [[Code Update Procedures]]
 * [[Perl Module Updates]]
 * [[R Module Updates]]
+* [[Release Testing]]
 
 
 
