@@ -9,4 +9,17 @@ To copy  table X from dev to test, for example:
 # Backup up X on test
 # Copy the data from  external_X to X on test
 
+On all three databases - dev, test and production - there is a package called MIGRATETABLES which is designed to migrate the following tables:
+
+* GENE_SYMBOLS
+* EXPRESSION_QTLS
+* PROBESETS
+* EXON_IDENTIFIERS
+* HERITABILITY
+* AFFY_EXON_PROBES
+* AFFY_EXON_PROBESET
+* SNPS
+* LOCATION_SPECIFIC_EQTL
+
+
 [[Database Update Procedures|Go back to Database Update Procedures]]
