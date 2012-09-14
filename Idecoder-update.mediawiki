@@ -165,7 +165,7 @@ vi $SRC/edu/ucdenver/ccp/iDecoder/file.properties
 
 ====Adding New Parsers====
     The java source is contained in the $SRC directory. There should be one xxxParser.java file for each source. ParserRunner executes them all.
-    Layout of the CodeLink File
+====Layout of the CodeLink File====
     The CodeLink files must be in the following format:
         The first two letters of the filename indicate the species
         Multiple entries within one column should be delimited by '///'
