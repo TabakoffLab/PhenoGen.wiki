@@ -27,8 +27,7 @@ To copy  table X from dev to test, for example:
 ====Detailed Steps====
 # Look at the procedure MIGRATETABlES.runAllMigrations
 # On dev, run datapumpWrite
-# Copy the dmp files from /data/userFiles/OracleExternalFiles/Development 
-to /data/userFiles/OracleExternalFiles/Test on phenogen
+# Copy the dmp files from /data/userFiles/OracleExternalFiles/Development to /data/userFiles/OracleExternalFiles/Test on phenogen
 # On test, run datapumpRead
 # On test, run createTableForMigration
 # On test, run copyTableOnDestination
