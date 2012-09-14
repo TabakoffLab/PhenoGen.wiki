@@ -1,11 +1,5 @@
 ==This page explains the IDecoder update procedures==
-
-
-
-===Fetching New Data===
-
-    Data files should be downloaded onto stan and parsed there
-
+===Historical Identifier and Link Counts===
 {|border="1" cellpadding="5"
 |-
 ! scope="col" | Date
@@ -52,6 +46,11 @@
 |5,421,171
 |9,127,605
 |}
+
+===Fetching New Data===
+
+    Data files should be downloaded onto stan and parsed there
+
 
     Before starting:
         cp -R /Users/smahaffey/iDecoder/InputFiles /Users/smahaffey/iDecoder/InputFiles_OLD
