@@ -1,0 +1,23 @@
+==This document tells how to update the EXON_IDENTIFIERS table==
+There are two views on dev that are important: onestep and twosteps.  The sql to create these views is below.
+
+<pre>
+CREATE OR REPLACE FORCE VIEW "INIA"."ONELINK" ("ID_NUMBER", "ORGANISM", "IDENTIFIER", "CATEGORY", "OTHER_ID_NUMBER", "OTHER_ORGANISM", "OTHER_IDENTIFIER", "OTHER_CATEGORY")
+AS
+  SELECT a.ID_NUMBER ID_NUMBER,
+    a.ORGANISM ORGANISM,
+    a.IDENTIFIER IDENTIFIER,
+    getcategory(a.IDENT_TYPE_ID) CATEGORY,
+    b.ID_NUMBER OTHER_ID_NUMBER,
+    b.ORGANISM OTHER_ORGANISM,
+    b.IDENTIFIER OTHER_IDENTIFIER,
+    getcategory(b.IDENT_TYPE_ID) OTHER_CATEGORY
+  FROM IDENTIFIERS a,
+    IDENTIFIERS b,
+    IDENTIFIER_LINKS3 ab
+  WHERE a.ID_NUMBER=ab.ID_NUMBER1
+  AND b.ID_NUMBER  = ab.ID_NUMBER2
+  AND b.ORGANISM  IN ('Mm','Rn')
+  AND a.ORGANISM  IN ('Mm','Rn')
+  AND b.ORGANISM   = a.ORGANISM;
+</pre>
