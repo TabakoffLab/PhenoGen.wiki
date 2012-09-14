@@ -121,4 +121,4 @@ from exon_id_step4;
 
 After this, move the new exon_identifiers table to test and production following the steps in [[Copy Database Tables|Copy Database Tables]]
 
-[[Go back to Database Update Procedures|https://github.com/TabakoffLab/PhenoGen/wiki/Database-Update-Procedures]]
+[[Database Update Procedures |Go back to Database Update Procedures]]
