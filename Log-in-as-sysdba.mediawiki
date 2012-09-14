@@ -11,3 +11,5 @@ select INSTANCE_NAME from v$instance
 Check to be sure that the instance_name is dev
 
 The procedure for test and prod are similar.
+
+[[Oracle Administration|Go back to Oracle Administration]]
