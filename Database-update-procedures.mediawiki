@@ -1,6 +1,7 @@
 ===These procedures involve updating tables in databases with new data===
 
-#[[IDecoder Update|https://github.com/TabakoffLab/PhenoGen/wiki/IDecoder-Update]]
-#[[Update EXON_IDENTIFIERS|https://github.com/TabakoffLab/PhenoGen/wiki/Update-EXON_IDENTIFIERS]]
+#[[IDecoder Update|IDecoder Update]]
+#[[Update EXON_IDENTIFIERS|Update EXON_IDENTIFIERS]]
+#[[Copy Database Tables]]
 
 [[Go back to Release Procedures|https://github.com/TabakoffLab/PhenoGen/wiki/Release-Procedures]]
