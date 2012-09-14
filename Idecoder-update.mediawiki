@@ -48,9 +48,7 @@
 |}
 
 ===Fetching New Data===
-
     Data files should be downloaded onto stan and parsed there
-
 ====Before Starting====
 <pre>
         cp -R /Users/smahaffey/iDecoder/InputFiles /Users/smahaffey/iDecoder/InputFiles_OLD
@@ -58,27 +56,33 @@
         export INPUT_FILES=/Users/smahaffey/iDecoder/InputFiles
 </pre>
         Logon to the production database before downloading the files and run the 'getDistinctArrays.sql' script in /Users/chornbak/cherylh/sql to see the list of arrays currently used by experiments. Double-check with the list below to make sure all chips are included in the list of files to be downloaded.
-        in separate windows, vi $WEB/common/siteVersion.jsp and vi $SRC/edu/ucdenver/ccp/iDecoder/file.properties 
+
+In separate windows, 
+<pre>
+vi $WEB/common/siteVersion.jsp
+vi $SRC/edu/ucdenver/ccp/iDecoder/file.properties
+</pre> 
 ====Affymetrix====
     Affymetrix Main Download Page and Mouse Exon Download Page and Rat Exon Download Page
     Note: a login is required to fetch these files. Use chornbak@mindspring.com/affymetrix253
         Download the following files into $INPUT_FILES/Affymetrix:
-            Affymetrix Genechip Drosophila Genome [DrosGenome1]
-            Affymetrix GeneChip Human Genome U133 Plus 2.0[HG-U133_Plus_2]
-            Affymetrix MoEx-1_0-st-v1 Probeset Annotations (you can find these 2 undert the Technical Documentation tab under the NetAffx Annotation Files heading)
-            Affymetrix MoEx-1_0-st-v1 Transcript Annotations
-            Affymetrix GeneChip Mouse Expression Array MOE430A [MOE430A]
-            Affymetrix GeneChip Mouse Expression Array MOE430B [MOE430B]
-            Affymetrix GeneChip Mouse Genome 430 2.0 [Mouse430_2]
-            Affymetrix GeneChip Murine Genome U74A [MG_U74A] (use file from InputFiles_OLD)
-            Affymetrix GeneChip Murine Genome U74Av2 [MG_U74Av2] (use file from InputFiles_OLD)
-            Affymetrix GeneChip Murine Genome U74Bv2 [MG_U74Bv2] (use file from InputFiles_OLD)
-            Affymetrix GeneChip Murine Genome U74Cv2 [MG_U74Cv2] (use file from InputFiles_OLD)
-            Affymetrix RnEx-1_0-st-v1 Probeset Annotations
-            Affymetrix RnEx-1_0-st-v1 Transcript Annotations
-            Affymetrix GeneChip Rat Expression Array RAE230A [RAE230A]
-            Affymetrix GeneChip Rat Genome U34A [RG_U34A]
-            Affymetrix GeneChip Rat Genome U34C [RG_U34C] 
+            *Affymetrix Genechip Drosophila Genome [DrosGenome1]
+            *Affymetrix GeneChip Human Genome U133 Plus 2.0[HG-U133_Plus_2]
+            *Affymetrix MoEx-1_0-st-v1 Probeset Annotations (you can find these 2 under the Technical Documentation tab under the NetAffx Annotation Files heading)
+            *Affymetrix MoEx-1_0-st-v1 Transcript Annotations
+            *Affymetrix GeneChip Mouse Expression Array MOE430A [MOE430A]
+            *Affymetrix GeneChip Mouse Expression Array MOE430B [MOE430B]
+            *Affymetrix GeneChip Mouse Genome 430 2.0 [Mouse430_2]
+            *Affymetrix GeneChip Murine Genome U74A [MG_U74A] (use file from InputFiles_OLD)
+            *Affymetrix GeneChip Murine Genome U74Av2 [MG_U74Av2] (use file from InputFiles_OLD)
+            *Affymetrix GeneChip Murine Genome U74Bv2 [MG_U74Bv2] (use file from InputFiles_OLD)
+            *Affymetrix GeneChip Murine Genome U74Cv2 [MG_U74Cv2] (use file from InputFiles_OLD)
+            *Affymetrix RnEx-1_0-st-v1 Probeset Annotations
+            *Affymetrix RnEx-1_0-st-v1 Transcript Annotations
+            *Affymetrix GeneChip Rat Expression Array RAE230A [RAE230A]
+            *Affymetrix GeneChip Rat Genome U34A [RG_U34A]
+            *Affymetrix GeneChip Rat Genome U34C [RG_U34C] 
+
         cd $INPUT_FILES/Affymetrix
         unzip \*.zip 
 ====CodeLink====
@@ -92,8 +96,8 @@
         Mu23k-Compugen-UCHSC 200um spot diam -- annotation file is /data/miamexpress_datafiles/arrays/bhaves/array41/Mu23KMAPV6-200micron_diameter_annot_adf.txt
         Qiagen33k-Operon -- annotation file is /data/miamexpress_datafiles/arrays/bhaves/array102/Qiagen_Mu33KMAPV1_adf_Feb02-06.txt 
     At this time, these chips aren't annotated with iDecoder because we don't support Quality Control or other filtering or statistics programs. As soon as bug number ZZZ-434 is implemented, this section needs to be updated.
-    ====Ensembl====
-        =====Human data files=====
+====Ensembl====
+=====Human data files=====
             Go to the Ensembl BioMart Tool page
             Choose Ensembl Genes (Sanger)
             Choose Homo sapiens genes
@@ -106,7 +110,7 @@
             Save file to $INPUT_FILES/Ensembl and call it Hs_Ensembl_Genes.csv
             Repeat above steps with Ensembl Transcript ID (instead of Ensembl Gene ID) and save to Hs_Ensembl_Transcripts.csv
             Repeat above steps with only Ensembl Gene ID and Ensembl Transcript ID selected and save as Hs_link_GtoTS.csv 
-        =====Mouse data files=====
+=====Mouse data files=====
             Go to the Ensembl BioMart Tool page
             Choose Ensembl Genes (Sanger)
             Choose Mus Musculus genes
@@ -119,7 +123,7 @@
             Save file to $INPUT_FILES/Ensembl and call it Mm_Ensembl_Genes.csv
             Repeat above steps with Ensembl Transcript ID (instead of Ensembl Gene ID) and save to Mm_Ensembl_Transcripts.csv
             Repeat above steps with only Ensembl Gene ID and Ensembl Transcript ID selected and save as Mm_link_GtoTS.csv 
-        =====Rat data files=====
+=====Rat data files=====
             Go to the Ensembl BioMart Tool page
             Choose Ensembl Genes (Sanger)
             Choose Rattus norvegicus genes
@@ -159,7 +163,7 @@
             gunzip ParserOutput.tar.gz
             tar -xvf ParserOutput.tar 
 
-    Adding New Parsers
+====Adding New Parsers====
     The java source is contained in the $SRC directory. There should be one xxxParser.java file for each source. ParserRunner executes them all.
     Layout of the CodeLink File
     The CodeLink files must be in the following format:
@@ -167,30 +171,30 @@
         Multiple entries within one column should be delimited by '///'
         If the chromosome field is larger than 9 characters (i.e., because it is something like 'Un|NW_20823'), the chromosome field will not be loaded. All other fields in that record will be loaded though.
         The columns should be in the following order:
-            Probe Name
-            NCBI Accession
-            UniGene ID
-            Description
-            symbol
-            LLID
-            UGRepAcc
-            Chromosome
-            Cytoband
-            GO_annotation
-            Expression Areas
-            SWISS-PROT
-            mapview_chromosome
-            start
-            end
-            strand
-            mgi_id
-            refseq_mrna_id
-            refseq_protein_id
-            Ensembl 
+            #Probe Name
+            #NCBI Accession
+            #UniGene ID
+            #Description
+            #symbol
+            #LLID
+            #UGRepAcc
+            #Chromosome
+            #Cytoband
+            #GO_annotation
+            #Expression Areas
+            #SWISS-PROT
+            #mapview_chromosome
+            #start
+            #end
+            #strand
+            #mgi_id
+            #refseq_mrna_id
+            #refseq_protein_id
+            #Ensembl 
 
-Top
 
-Loading Data into Identifier Tables
+
+===Loading Data into Identifier Tables===
 The loader scripts are on phenogen.
 
     logon to phenogen as smahaffey
