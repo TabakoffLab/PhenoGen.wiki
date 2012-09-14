@@ -1,0 +1,3 @@
+===This page is to document Oracle Administration tasks===
+
+[[Database Administration|Go back to Database Administration]]
