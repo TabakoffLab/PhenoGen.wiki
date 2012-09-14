@@ -107,3 +107,6 @@ The table EXON_ID_STEP4 is just about what we want.  Before copying the data to 
 |26,996,922
 |33,221,004
 |}
+
+
+[[Go back to Database Update Procedures|https://github.com/TabakoffLab/PhenoGen/wiki/Database-Update-Procedures]]
