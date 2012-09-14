@@ -4,4 +4,4 @@
 #[[Update EXON_IDENTIFIERS|Update EXON_IDENTIFIERS]]
 #[[Copy Database Tables]]
 
-[[Go back to Release Procedures|https://github.com/TabakoffLab/PhenoGen/wiki/Release-Procedures]]
+[[Release Procedures|Go back to Release Procedures]]
