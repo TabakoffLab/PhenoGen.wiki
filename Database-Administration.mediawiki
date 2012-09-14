@@ -1,6 +1,6 @@
 ===Documentation for PhenoGen Database Administration===
 
-# Oracle Administration
-# mySQL Administration
+# [[Oracle Administration]]
+# [[mySQL Administration]]
 
-[[Go back to Home|https://github.com/TabakoffLab/PhenoGen/wiki/HOME]]
+[[Home|Go back to Home]]
