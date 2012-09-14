@@ -1,0 +1,1 @@
+===Documentation of Steps Required to Release a new Version of PhenoGen===
