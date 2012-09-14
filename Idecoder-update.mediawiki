@@ -82,7 +82,7 @@
         cd $INPUT_FILES/Affymetrix
         unzip \*.zip 
 ====CodeLink====
-    CodeLink Main Link
+
     Razvan downloaded and modified these files on April 17, 2006. During the last iDecoder update, these files show a 'Last Modified Date' of March 31, 2006, so use Razvan's file unless these are updated later.
         Download UniSet Mouse I
         Download Mouse Whole Genome
