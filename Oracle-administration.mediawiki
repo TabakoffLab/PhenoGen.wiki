@@ -1,3 +1,8 @@
 ===This page is to document Oracle Administration tasks===
 
+# [[Log in as SQLDBA]]
+# [[Add Tablespace File]]
+
+
+
 [[Database Administration|Go back to Database Administration]]
