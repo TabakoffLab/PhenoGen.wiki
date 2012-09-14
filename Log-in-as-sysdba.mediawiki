@@ -10,3 +10,4 @@ select INSTANCE_NAME from v$instance
 </pre>
 Check to be sure that the instance_name is dev
 
+The procedure for test and prod are similar.
