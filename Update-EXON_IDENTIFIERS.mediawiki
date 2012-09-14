@@ -42,3 +42,29 @@ AS
   AND a.ORGANISM         IN ('Mm','Rn')
   AND b.ORGANISM          = a.ORGANISM;
 </pre>
+
+The exon_identifers table is created in steps.
+
+First, create the table EXON_ID_STEP1.
+
+<pre>
+create table EXON_ID_STEP1 as select * from onelink;
+</pre>
+
+Second, create the table EXON_ID_STEP2.
+
+Ideally you would like to do this:
+
+<pre>
+create table EXON_ID_STEP2 as select distinct * from twolinks;
+</pre>
+
+However, this won't work since it will take too long.  Instead, break the query into parts:
+
+<pre>
+create table EXON_ID_STEP2 as select distinct * from twolinks where id_number < 1000000;
+...
+insert into EXON_ID_STEP2 select distinct * from twolinks where id_number < 7000000 and id_number >= 6000000;
+
+
+</pre>
