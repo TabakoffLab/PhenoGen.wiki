@@ -1,0 +1,12 @@
+==How to Log in to Oracle as sysdba==
+
+
+If you want to log in to dev:
+<pre>
+sudo su - oracle
+export ORACLE_SID=dev
+sqlplus "/as sysdba"
+select INSTANCE_NAME from v$instance
+</pre>
+Check to be sure that the instance_name is dev
+
