@@ -1,6 +1,6 @@
 ===This page is to document Oracle Administration tasks===
 
-# [[Log in as SQLDBA]]
+# [[Log in as SYSDBA]]
 # [[Add Tablespace File]]
 
 
