@@ -104,6 +104,6 @@ The table EXON_ID_STEP4 is just about what we want.  Before copying the data to 
 |90,185,893
 |-
 |EXON_ID_STEP4
-|26,405,561
+|26,996,922
 |33,221,004
 |}
