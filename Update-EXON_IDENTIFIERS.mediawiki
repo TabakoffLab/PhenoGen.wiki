@@ -109,4 +109,16 @@ The table EXON_ID_STEP4 is just about what we want.  Before copying the data to 
 |}
 
 
+Finally, make a backup of the exon_identifiers table.  Then truncate the exon_identifiers table and insert the data from EXON_ID_STEP4 into the exon_identifiers table.
+
+<pre>
+create table exon_identifiers_Sep1 as select * from exon_identifiers;
+truncate table exon_identifiers;
+insert into exon_identifiers (ID_NUMBER,OTHER_ID_NUMBER,IDENTIFIER,OTHER_IDENTIFIER,ORGANISM,CATEGORY,OTHER_CATEGORY)
+select (ID_NUMBER,OTHER_ID_NUMBER,IDENTIFIER,OTHER_IDENTIFIER,ORGANISM,CATEGORY,OTHER_CATEGORY) 
+from exon_id_step4; 
+</pre>
+
+After this, move the new exon_identifiers table to test and production following the steps in [[Copy Database Tables|Copy-Database-Tables]]
+
 [[Go back to Database Update Procedures|https://github.com/TabakoffLab/PhenoGen/wiki/Database-Update-Procedures]]
