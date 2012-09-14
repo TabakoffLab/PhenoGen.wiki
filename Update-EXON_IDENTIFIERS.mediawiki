@@ -68,3 +68,9 @@ insert into EXON_ID_STEP2 select distinct * from twolinks where id_number < 7000
 
 
 </pre>
+
+Step 3: Create the table EXON_ID_STEP3 as follows:
+
+<pre>
+
+</pre>
