@@ -82,3 +82,6 @@ create table EXON_ID_STEP4 as
 select * from EXON_ID_STEP3 e3
 where exists (select * from AFFY_EXON_PROBESET a where e3.OTHER_IDENTIFIER=to_char(a.probeset_id))
 </pre>
+
+The table EXON_ID_STEP4 is just about what we want.  Before copying the data to EXON_IDENTIFIERS, do some counts.
+
