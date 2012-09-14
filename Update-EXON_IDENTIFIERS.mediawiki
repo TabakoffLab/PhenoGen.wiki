@@ -85,3 +85,25 @@ where exists (select * from AFFY_EXON_PROBESET a where e3.OTHER_IDENTIFIER=to_ch
 
 The table EXON_ID_STEP4 is just about what we want.  Before copying the data to EXON_IDENTIFIERS, do some counts.
 
+{|border="1" cellpadding="5"
+|-
+! scope="col" | Table Count
+! scope="col" | May 2012
+! scope="col" | September 2012
+|-
+|EXON_ID_STEP1
+|12,663,954
+|12,747,678
+|-
+|EXON_ID_STEP2
+|79,857,030
+|81,967,361
+|-
+|EXON_ID_STEP3
+|88,273,670
+|90,185,893
+|-
+|EXON_ID_STEP4
+|26,405,561
+|33,221,004
+|}
