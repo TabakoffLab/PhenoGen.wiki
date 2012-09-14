@@ -72,5 +72,13 @@ insert into EXON_ID_STEP2 select distinct * from twolinks where id_number < 7000
 Step 3: Create the table EXON_ID_STEP3 as follows:
 
 <pre>
+create table EXON_ID_STEP3 as select * from EXON_ID_STEP1 union select * from EXON_ID_STEP2
+</pre>
 
+Step 4: Create the table EXON_ID_STEP4 as follows:
+
+<pre>
+create table EXON_ID_STEP4 as 
+select * from EXON_ID_STEP3 e3
+where exists (select * from AFFY_EXON_PROBESET a where e3.OTHER_IDENTIFIER=to_char(a.probeset_id))
 </pre>
