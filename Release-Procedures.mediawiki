@@ -1,1 +1,9 @@
 ===Documentation of Steps Required to Release a new Version of PhenoGen===
+
+* [[Database Update Procedures|https://github.com/TabakoffLab/PhenoGen/wiki/Database-Update-Procedures]]
+* [[Code Update Procedures|https://github.com/TabakoffLab/PhenoGen/wiki/Code-Update-Procedures]]
+* [[Perl Module Updates|https://github.com/TabakoffLab/PhenoGen/wiki/Perl-Module-Udpates]]
+
+
+
+[[Go back to Home|https://github.com/TabakoffLab/PhenoGen/wiki/HOME]]
