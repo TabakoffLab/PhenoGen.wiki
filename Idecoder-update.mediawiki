@@ -83,11 +83,10 @@
         unzip \*.zip 
 ====CodeLink====
 
-    Razvan downloaded and modified these files on April 17, 2006. During the last iDecoder update, these files show a 'Last Modified Date' of March 31, 2006, so use Razvan's file unless these are updated later.
-        Download UniSet Mouse I
-        Download Mouse Whole Genome
-        Download Rat Whole Genome 
-    ====Custom Arrays====
+        * Download UniSet Mouse I
+        * Download Mouse Whole Genome
+        * Download Rat Whole Genome
+====Custom Arrays====
     During the last iDecoder update, the following custom arrays showed up in the getDistinctArrays list:
         MM_cDNA -- annotation file is /data/miamexpress_datafiles/arrays/ponomarev/array42/mm10_UTxAustin_ADF_annot_10152004.txt
         Mu23k-Compugen-UCHSC 200um spot diam -- annotation file is /data/miamexpress_datafiles/arrays/bhaves/array41/Mu23KMAPV6-200micron_diameter_annot_adf.txt
