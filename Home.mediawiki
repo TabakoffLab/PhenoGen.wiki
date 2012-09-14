@@ -2,6 +2,6 @@
 
 ===Here you will find documentation for the PhenoGen website.===
 
-#[[Code Documentation|https://github.com/TabakoffLab/PhenoGen/wiki/Code-Documentation]]
-#[[Release Procedures|https://github.com/TabakoffLab/PhenoGen/wiki/Release-Procedures]]
-#[[Database Administration|https://github.com/TabakoffLab/PhenoGen/wiki/Database-Administration]]
+#[[Code Documentation]]
+#[[Release Procedures]]
+#[[Database Administration]]
