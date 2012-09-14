@@ -1,0 +1,1 @@
+=== This page describes how to copy tables from dev to test to production using external tables ===
