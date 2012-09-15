@@ -64,6 +64,7 @@ vi $WEB/common/siteVersion.jsp
 vi $SRC/edu/ucdenver/ccp/iDecoder/file.properties
 </pre> 
 ====Affymetrix====
+[[Idecoder Update|Top]]
 Important Links:
 *[[Affymetrix Main Download Page|http://www.affymetrix.com/support/technical/annotationfilesmain.affx]]
 *[[Affymetrix Mouse Exon Download Page|http://www.affymetrix.com/estore/browse/products.jsp?productId=131474&categoryId=35765#1_3]]
