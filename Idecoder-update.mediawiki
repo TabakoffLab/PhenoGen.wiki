@@ -54,7 +54,9 @@
         cp -R /Users/smahaffey/iDecoder/Output /Users/smahaffey/iDecoder/Output_OLD
         export INPUT_FILES=/Users/smahaffey/iDecoder/InputFiles
 </pre>
-        Logon to the production database before downloading the files and run the 'getDistinctArrays.sql' script in /Users/chornbak/cherylh/sql to see the list of arrays currently used by experiments. Double-check with the list below to make sure all chips are included in the list of files to be downloaded.
+Logon to the production database before downloading the files.
+Run the 'getDistinctArrays.sql' script in /Users/chornbak/cherylh/sql to see the list of arrays currently used by experiments. 
+Double-check with the list below to make sure all chips are included in the list of files to be downloaded.
 
 In separate windows, 
 <pre>
@@ -62,13 +64,18 @@ vi $WEB/common/siteVersion.jsp
 vi $SRC/edu/ucdenver/ccp/iDecoder/file.properties
 </pre> 
 ====Affymetrix====
-    Affymetrix Main Download Page and Mouse Exon Download Page and Rat Exon Download Page
-    Note: a login is required to fetch these files. Use chornbak@mindspring.com/affymetrix253
+[[Affymetrix Main Download Page|http://www.affymetrix.com/support/technical/annotationfilesmain.affx]]
+[[Affymetrix Mouse Exon Download Page|http://www.affymetrix.com/estore/browse/products.jsp?productId=131474&categoryId=35765#1_3]]
+[[Affymetrix Rat Exon Download Page|http://www.affymetrix.com/estore/browse/products.jsp?productId=131489&categoryId=35748#1_3]]
+
+Note: a login is required to fetch these files. Use chornbak@mindspring.com/affymetrix253
+
         Download the following files into $INPUT_FILES/Affymetrix:
 
 * Affymetrix Genechip Drosophila Genome [DrosGenome1]
 * Affymetrix GeneChip Human Genome U133 Plus 2.0[HG-U133_Plus_2]
-* Affymetrix MoEx-1_0-st-v1 Probeset Annotations (you can find these 2 under the Technical Documentation tab under the NetAffx Annotation Files heading)
+* Affymetrix MoEx-1_0-st-v1 Probeset Annotations 
+**You can find these 2 under the Technical Documentation tab under the NetAffx Annotation Files heading
 * Affymetrix MoEx-1_0-st-v1 Transcript Annotations
 * Affymetrix GeneChip Mouse Expression Array MOE430A [MOE430A]
 * Affymetrix GeneChip Mouse Expression Array MOE430B [MOE430B]
@@ -93,24 +100,36 @@ vi $SRC/edu/ucdenver/ccp/iDecoder/file.properties
         * Download Rat Whole Genome
 ====Custom Arrays====
     During the last iDecoder update, the following custom arrays showed up in the getDistinctArrays list:
-        MM_cDNA -- annotation file is /data/miamexpress_datafiles/arrays/ponomarev/array42/mm10_UTxAustin_ADF_annot_10152004.txt
-        Mu23k-Compugen-UCHSC 200um spot diam -- annotation file is /data/miamexpress_datafiles/arrays/bhaves/array41/Mu23KMAPV6-200micron_diameter_annot_adf.txt
-        Qiagen33k-Operon -- annotation file is /data/miamexpress_datafiles/arrays/bhaves/array102/Qiagen_Mu33KMAPV1_adf_Feb02-06.txt 
-    At this time, these chips aren't annotated with iDecoder because we don't support Quality Control or other filtering or statistics programs. As soon as bug number ZZZ-434 is implemented, this section needs to be updated.
+{|border="1" cellpadding="5"
+|-
+! scope="col" | Custom Array
+! scope="col" | Annotation File
+|-
+| MM_cDNA
+| /data/miamexpress_datafiles/arrays/ponomarev/array42/mm10_UTxAustin_ADF_annot_10152004.txt
+|-
+|Mu23k-Compugen-UCHSC 200um spot diam
+|/data/miamexpress_datafiles/arrays/bhaves/array41/Mu23KMAPV6-200micron_diameter_annot_adf.txt
+|-
+|Qiagen33k-Operon
+|/data/miamexpress_datafiles/arrays/bhaves/array102/Qiagen_Mu33KMAPV1_adf_Feb02-06.txt 
+|}
+
+At this time, these chips aren't annotated with iDecoder because we don't support Quality Control or other filtering or statistics programs. As soon as bug number ZZZ-434 is implemented, this section needs to be updated.
 ====Ensembl====
 =====Human data files=====
-            Go to the Ensembl BioMart Tool page
-            Choose Ensembl Genes (Sanger)
-            Choose Homo sapiens genes
-            Click on Attributes link on left
-            Expand Gene section
-            Check Ensembl Gene ID, Chromosome Name, Gene Start, Gene End, and Strand
-            Click Results button
-            Export all results to File CSV, check Unique results only
-            Click Go button
-            Save file to $INPUT_FILES/Ensembl and call it Hs_Ensembl_Genes.csv
-            Repeat above steps with Ensembl Transcript ID (instead of Ensembl Gene ID) and save to Hs_Ensembl_Transcripts.csv
-            Repeat above steps with only Ensembl Gene ID and Ensembl Transcript ID selected and save as Hs_link_GtoTS.csv 
+#Go to the Ensembl BioMart Tool page
+#Choose Ensembl Genes (Sanger)
+#Choose Homo sapiens genes
+#Click on Attributes link on left
+#Expand Gene section
+#Check Ensembl Gene ID, Chromosome Name, Gene Start, Gene End, and Strand
+#Click Results button
+#Export all results to File CSV, check Unique results only
+#Click Go button
+#Save file to $INPUT_FILES/Ensembl and call it Hs_Ensembl_Genes.csv
+#Repeat above steps with Ensembl Transcript ID (instead of Ensembl Gene ID) and save to Hs_Ensembl_Transcripts.csv
+#Repeat above steps with only Ensembl Gene ID and Ensembl Transcript ID selected and save as Hs_link_GtoTS.csv 
 =====Mouse data files=====
             Go to the Ensembl BioMart Tool page
             Choose Ensembl Genes (Sanger)
