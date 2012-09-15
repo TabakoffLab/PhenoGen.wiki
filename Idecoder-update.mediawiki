@@ -65,25 +65,27 @@ vi $SRC/edu/ucdenver/ccp/iDecoder/file.properties
     Affymetrix Main Download Page and Mouse Exon Download Page and Rat Exon Download Page
     Note: a login is required to fetch these files. Use chornbak@mindspring.com/affymetrix253
         Download the following files into $INPUT_FILES/Affymetrix:
-            * Affymetrix Genechip Drosophila Genome [DrosGenome1]
-            * Affymetrix GeneChip Human Genome U133 Plus 2.0[HG-U133_Plus_2]
-            * Affymetrix MoEx-1_0-st-v1 Probeset Annotations (you can find these 2 under the Technical Documentation tab under the NetAffx Annotation Files heading)
-            * Affymetrix MoEx-1_0-st-v1 Transcript Annotations
-            *Affymetrix GeneChip Mouse Expression Array MOE430A [MOE430A]
-            *Affymetrix GeneChip Mouse Expression Array MOE430B [MOE430B]
-            *Affymetrix GeneChip Mouse Genome 430 2.0 [Mouse430_2]
-            *Affymetrix GeneChip Murine Genome U74A [MG_U74A] (use file from InputFiles_OLD)
-            *Affymetrix GeneChip Murine Genome U74Av2 [MG_U74Av2] (use file from InputFiles_OLD)
-            *Affymetrix GeneChip Murine Genome U74Bv2 [MG_U74Bv2] (use file from InputFiles_OLD)
-            *Affymetrix GeneChip Murine Genome U74Cv2 [MG_U74Cv2] (use file from InputFiles_OLD)
-            *Affymetrix RnEx-1_0-st-v1 Probeset Annotations
-            *Affymetrix RnEx-1_0-st-v1 Transcript Annotations
-            *Affymetrix GeneChip Rat Expression Array RAE230A [RAE230A]
-            *Affymetrix GeneChip Rat Genome U34A [RG_U34A]
-            *Affymetrix GeneChip Rat Genome U34C [RG_U34C] 
 
+* Affymetrix Genechip Drosophila Genome [DrosGenome1]
+* Affymetrix GeneChip Human Genome U133 Plus 2.0[HG-U133_Plus_2]
+* Affymetrix MoEx-1_0-st-v1 Probeset Annotations (you can find these 2 under the Technical Documentation tab under the NetAffx Annotation Files heading)
+* Affymetrix MoEx-1_0-st-v1 Transcript Annotations
+* Affymetrix GeneChip Mouse Expression Array MOE430A [MOE430A]
+* Affymetrix GeneChip Mouse Expression Array MOE430B [MOE430B]
+* Affymetrix GeneChip Mouse Genome 430 2.0 [Mouse430_2]
+* Affymetrix GeneChip Murine Genome U74A [MG_U74A] (use file from InputFiles_OLD)
+* Affymetrix GeneChip Murine Genome U74Av2 [MG_U74Av2] (use file from InputFiles_OLD)
+* Affymetrix GeneChip Murine Genome U74Bv2 [MG_U74Bv2] (use file from InputFiles_OLD)
+* Affymetrix GeneChip Murine Genome U74Cv2 [MG_U74Cv2] (use file from InputFiles_OLD)
+* Affymetrix RnEx-1_0-st-v1 Probeset Annotations
+* Affymetrix RnEx-1_0-st-v1 Transcript Annotations
+* Affymetrix GeneChip Rat Expression Array RAE230A [RAE230A]
+* Affymetrix GeneChip Rat Genome U34A [RG_U34A]
+* Affymetrix GeneChip Rat Genome U34C [RG_U34C] 
+<pre>
         cd $INPUT_FILES/Affymetrix
         unzip \*.zip 
+</pre>
 ====CodeLink====
 
         * Download UniSet Mouse I
