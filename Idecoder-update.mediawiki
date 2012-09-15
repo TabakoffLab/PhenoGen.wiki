@@ -274,7 +274,7 @@ The directory structure is as follows:
 |Links.ctl
 |
 |-
-|/data/smahaffey/iDecoder/scripts/ParsedFiles
+|/data/smahaffey/iDecoder/ParsedFiles
 |Bad.out
 |
 |-
@@ -290,7 +290,7 @@ The directory structure is as follows:
 |Info.out
 |
 |-
-|/data/smahaffey/iDecoder/scripts/log
+|/data/smahaffey/iDecoder/log
 |.log
 |Check these after every run
 |-
