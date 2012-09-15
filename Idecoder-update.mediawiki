@@ -50,9 +50,9 @@
 Data files should be downloaded onto stan and parsed there
 ====Before Starting====
 <pre>
-        cp -R /Users/smahaffey/iDecoder/InputFiles /Users/smahaffey/iDecoder/InputFiles_OLD
-        cp -R /Users/smahaffey/iDecoder/Output /Users/smahaffey/iDecoder/Output_OLD
-        export INPUT_FILES=/Users/smahaffey/iDecoder/InputFiles
+cp -R /Users/smahaffey/iDecoder/InputFiles /Users/smahaffey/iDecoder/InputFiles_OLD
+cp -R /Users/smahaffey/iDecoder/Output /Users/smahaffey/iDecoder/Output_OLD
+export INPUT_FILES=/Users/smahaffey/iDecoder/InputFiles
 </pre>
 Logon to the production database before downloading the files.
 Run the 'getDistinctArrays.sql' script in /Users/chornbak/cherylh/sql to see the list of arrays currently used by experiments. 
@@ -69,6 +69,7 @@ Important Links:
 *[[Affymetrix Mouse Exon Download Page|http://www.affymetrix.com/estore/browse/products.jsp?productId=131474&categoryId=35765#1_3]]
 *[[Affymetrix Rat Exon Download Page|http://www.affymetrix.com/estore/browse/products.jsp?productId=131489&categoryId=35748#1_3]]
 Note: a login is required to fetch these files. Use chornbak@mindspring.com/affymetrix253
+
 Download the following files into $INPUT_FILES/Affymetrix:
 * Affymetrix Genechip Drosophila Genome [DrosGenome1]
 * Affymetrix GeneChip Human Genome U133 Plus 2.0[HG-U133_Plus_2]
@@ -223,29 +224,81 @@ logon to phenogen as smahaffey
 cd iDecoder/scripts
 </pre>
 The directory structure is as follows:
-/data/smahaffey/
-    	iDecoder
-    		scripts
-    			loadAll.sh -- runs loading process
-    			sql
-    				createIdentifierIndexes.sql
-    				createLinkIndexes.sql
-    				createLoadIndexes.sql
-    				createLoadSchema.sql
-    				createMainSchema.sql
-    				promoteInfo.sql
-    				promoteLinks.sql
-    				updateLocations.sql
-    			ctl
-    				Info.ctl
-    				Links.ctl
-    		ParserFiles
-    			There should be two (Info and Links) for each
-    			data source.  They are located in the main scripts directory.
-    		log
-    			.log files -- check these after each run
-    			.bad files -- check these after each run
-    		
+{|border="1" cellpadding="5"
+|-
+! scope="col" |Directory
+! scope="col" | File
+! scope="col" | Comment
+|-
+|/data/smahaffey/iDecoder/scripts
+|loadAll.sh
+|runs loading process
+|-
+|/data/smahaffey/iDecoder/scripts/sql
+|createIdentifierIndexes.sql
+|
+|-
+|
+|createLinkIndexes.sql
+|
+|-
+|
+|createLoadIndexes.sql
+|
+|-
+|
+|createLoadSchema.sql
+|
+|-
+|
+|createMainSchema.sql
+|
+|-
+|
+|promoteInfo.sql
+|
+|-
+|
+|promoteLinks.sql
+|
+|-
+|
+|updateLocations.sql
+|
+|-
+|
+|/data/smahaffey/iDecoder/scripts/ctl
+|Info.ctl
+|
+|-
+|
+|Links.ctl
+|
+|-
+|/data/smahaffey/iDecoder/scripts/ParsedFiles
+|*Bad.out
+|
+|-
+|
+|*Debug.out
+|
+|-
+|
+|*Links.out
+|
+|-
+|
+|*Info.out
+|
+|-
+|/data/smahaffey/iDecoder/scripts/log
+|*.log
+|Check these after every run
+|-
+|
+|*.bad
+|Check these after every run
+|}
 
 There may be BAD files left over from a prior run. If these need to be retained, move them to another directory; the loadAll.sh script deletes all files with a ".bad" extension.
 Run loadAll.sh from the current directory. You must supply the ORACLE_SID and the INIA password as arguments. The ORACLE_SID can be either dev, test, or prod. The script does not generate its own log, so redirect output to a file:
@@ -253,15 +306,19 @@ Run loadAll.sh from the current directory. You must supply the ORACLE_SID and th
 $ ./loadAll.sh dev password > ../log/loadAllDev.log
 </pre>
 The script runs sqlldr for each of the input files and then runs sqlplus to move the data into the final tables. It takes about an hour to run.
-    vi ~/iDecoder/log/*.log ~/iDecoder/log/*.bad and make sure no errors occurred
-    *** 11/21/11 *** -- Not sure if this is a problem anymore:
-    updateLocations.sql may generate an error -- check the log file. If so, update the locations values for those identifiers that contain them. See sql/updateLocations.sql for the script.
-    Just FYI -- nothing needs to be done -- A new table called PUBLIC_EXPERIMENTS was added to store the IDs of the experiments whose arrays are available to all registered users. A file called PUBLIC_EXPERIMENTS.sql exists in the $ADMIN/schemaDefinition directory which creates the table in the database.
-    ??? Still need to do this? -- it was necessary because Laura got location information differently than what iDecoder data sources gave us. But I don't think we need to do it anymore. -- update location and gene symbol information for Laura by running ~/sql/mouseInfo.sql and ~/sql/ratInfo.sql
-    If Laura has re-calculated eQTLs (or initially calculated for a new tissue, for example), you will need to do the following:
-        update the expression_qtls table with instructions in the Expression_QTLs table population section here
-        Update the gene_symbols table with instructions in the Gene_symbols table population section here 
-    add new gene symbols and links to probeset ids from the expression_qtls table by running ~/sql/addExpressionQTLInfo.sql.
+<pre>
+vi ~/iDecoder/log/*.log
+vi ~/iDecoder/log/*.bad 
+</pre>
+Make sure no errors occurred
+11/21/11 -- Not sure if this is a problem anymore:
+updateLocations.sql may generate an error -- check the log file. If so, update the locations values for those identifiers that contain them. See sql/updateLocations.sql for the script.
+Just FYI -- nothing needs to be done -- A new table called PUBLIC_EXPERIMENTS was added to store the IDs of the experiments whose arrays are available to all registered users. A file called PUBLIC_EXPERIMENTS.sql exists in the $ADMIN/schemaDefinition directory which creates the table in the database.
+??? Still need to do this? -- it was necessary because Laura got location information differently than what iDecoder data sources gave us. But I don't think we need to do it anymore. -- update location and gene symbol information for Laura by running ~/sql/mouseInfo.sql and ~/sql/ratInfo.sql
+If Laura has re-calculated eQTLs (or initially calculated for a new tissue, for example), you will need to do the following:
+update the expression_qtls table with instructions in the Expression_QTLs table population section here
+Update the gene_symbols table with instructions in the Gene_symbols table population section here 
+add new gene symbols and links to probeset ids from the expression_qtls table by running ~/sql/addExpressionQTLInfo.sql.
     start ~/sql/identifier_links3_table.sql
     update iDecoderDoc.jsp with the statistics and date of the update
     update $WEB/common/siteVersion.jsp with the statistics and date of the update
@@ -269,20 +326,20 @@ The script runs sqlldr for each of the input files and then runs sqlplus to move
     create the master reference set files required for SPIA (Sorin's pathway) R program:
         Edit the RefSetCreator program in $SRC/edu/ucdenver/ccp/iDecoder directory and un-comment any calls.
         Run the RefSetCreator program in $SRC/edu/ucdenver/ccp/iDecoder directory using 'ant runRefSetCreator'. This creates files in /Users/chornbak/Desktop/ReferenceFiles directory. This takes 6 hours!!!
-        copy the xxx_Final files to ~/userFiles/public/GeneLists/ReferenceFiles directory on both stan and amc-kenny 
+copy the xxx_Final files to ~/userFiles/public/GeneLists/ReferenceFiles directory on both stan and amc-kenny 
 
-Top
 
-Creating Java Web Start Application
 
-    Download latest version of JUNG
-    Put jung-*, colt..., collections... jars into WEB-INF/lib AND into $PHENOGEN/lib -- need in both places because the jnlp file has to reference the lib directory because it can't reference WEB-INF/lib. AAGH!
-    cp log4j jars from WEB-INF/lib into $PHENOGEN/lib -- need in both places
-    Create DrawGraph.java and compile it
-    build.xml script needs the jar-classpath and pathconvert to manifest-classpath to convert it to a useable form for the manifest
-    The jar that contains the code I've written should have the class files, but NOT the dependent jars required by JUNG.
-    Have to sign the new jar and also the dependent jars all together at the same time
-    The jnlp file includes the new jar and all the JUNG dependent jars under the lib directory 
+===Creating Java Web Start Application===
+
+Download latest version of JUNG
+Put jung-*, colt..., collections... jars into WEB-INF/lib AND into $PHENOGEN/lib -- need in both places because the jnlp file has to reference the lib directory because it can't reference WEB-INF/lib. AAGH!
+cp log4j jars from WEB-INF/lib into $PHENOGEN/lib -- need in both places
+Create DrawGraph.java and compile it
+build.xml script needs the jar-classpath and pathconvert to manifest-classpath to convert it to a useable form for the manifest
+The jar that contains the code I've written should have the class files, but NOT the dependent jars required by JUNG.
+Have to sign the new jar and also the dependent jars all together at the same time
+The jnlp file includes the new jar and all the JUNG dependent jars under the lib directory 
 
 
 [[Database Update Procedures|Go back to Database Update Procedures]]
