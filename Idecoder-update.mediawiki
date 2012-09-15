@@ -65,6 +65,7 @@ vi $SRC/edu/ucdenver/ccp/iDecoder/file.properties
 </pre> 
 ====Affymetrix====
 [[Idecoder Update|Top]]
+
 Important Links:
 *[[Affymetrix Main Download Page|http://www.affymetrix.com/support/technical/annotationfilesmain.affx]]
 *[[Affymetrix Mouse Exon Download Page|http://www.affymetrix.com/estore/browse/products.jsp?productId=131474&categoryId=35765#1_3]]
@@ -94,6 +95,8 @@ Download the following files into $INPUT_FILES/Affymetrix:
         unzip \*.zip 
 </pre>
 ====CodeLink====
+[[Idecoder Update|Top]]
+
 * Download UniSet Mouse I
 * Download Mouse Whole Genome
 * Download Rat Whole Genome
@@ -115,6 +118,8 @@ During the last iDecoder update, the following custom arrays showed up in the ge
 |}
 At this time, these chips aren't annotated with iDecoder because we don't support Quality Control or other filtering or statistics programs. As soon as bug number ZZZ-434 is implemented, this section needs to be updated.
 ====Ensembl====
+[[Idecoder Update|Top]]
+
 =====Human data files=====
 #Go to the Ensembl BioMart Tool page
 #Choose Ensembl Genes (Sanger)
@@ -155,6 +160,8 @@ At this time, these chips aren't annotated with iDecoder because we don't suppor
 #Repeat above steps with Ensembl Transcript ID (instead of Ensembl Gene ID) and save to Rn_Ensembl_Transcripts.csv
 #Repeat above steps with only Ensembl Gene ID and Ensembl Transcript ID selected and save as Rn_link_GtoTS.csv 
 ====Other====
+[[Idecoder Update|Top]]
+
 The code for automatically downloading annotation files from FlyBase, MGI, NCBI, RGD, and SwissProt is in a class located here: 
 <pre>
 $SRC/edu/ucdenver/ccp/iDecoder/FileGetter.java. 
@@ -165,7 +172,7 @@ ant runFileGetter.
 </pre>
 Either add the gunzip step to the FileGetter.java or unzip the .gz files in each directory. 
 ===Parsing Input Files===
-
+[[Idecoder Update|Top]]
 Parse the files on stan
 cd $SRC/edu/ucdenver/ccp/iDecoder
 vi file.properties file to specify the list of files to be parsed.
@@ -191,6 +198,8 @@ gunzip ParserOutput.tar.gz
 tar -xvf ParserOutput.tar 
 </pre>
 ====Adding New Parsers====
+[[Idecoder Update|Top]]
+
 The java source is contained in the $SRC directory. There should be one xxxParser.java file for each source. ParserRunner executes them all.
 ====Layout of the CodeLink File====
 The CodeLink files must be in the following format:
