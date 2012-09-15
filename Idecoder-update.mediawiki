@@ -46,7 +46,6 @@
 |5,421,171
 |9,127,605
 |}
-
 ===Fetching New Data===
     Data files should be downloaded onto stan and parsed there
 ====Before Starting====
@@ -66,10 +65,10 @@ vi $SRC/edu/ucdenver/ccp/iDecoder/file.properties
     Affymetrix Main Download Page and Mouse Exon Download Page and Rat Exon Download Page
     Note: a login is required to fetch these files. Use chornbak@mindspring.com/affymetrix253
         Download the following files into $INPUT_FILES/Affymetrix:
-            *Affymetrix Genechip Drosophila Genome [DrosGenome1]
-            *Affymetrix GeneChip Human Genome U133 Plus 2.0[HG-U133_Plus_2]
-            *Affymetrix MoEx-1_0-st-v1 Probeset Annotations (you can find these 2 under the Technical Documentation tab under the NetAffx Annotation Files heading)
-            *Affymetrix MoEx-1_0-st-v1 Transcript Annotations
+            * Affymetrix Genechip Drosophila Genome [DrosGenome1]
+            * Affymetrix GeneChip Human Genome U133 Plus 2.0[HG-U133_Plus_2]
+            * Affymetrix MoEx-1_0-st-v1 Probeset Annotations (you can find these 2 under the Technical Documentation tab under the NetAffx Annotation Files heading)
+            * Affymetrix MoEx-1_0-st-v1 Transcript Annotations
             *Affymetrix GeneChip Mouse Expression Array MOE430A [MOE430A]
             *Affymetrix GeneChip Mouse Expression Array MOE430B [MOE430B]
             *Affymetrix GeneChip Mouse Genome 430 2.0 [Mouse430_2]
