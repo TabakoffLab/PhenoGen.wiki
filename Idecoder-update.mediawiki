@@ -275,27 +275,27 @@ The directory structure is as follows:
 |
 |-
 |/data/smahaffey/iDecoder/scripts/ParsedFiles
-|*Bad.out
+|Bad.out
 |
 |-
 |
-|*Debug.out
+|Debug.out
 |
 |-
 |
-|*Links.out
+|Links.out
 |
 |-
 |
-|*Info.out
+|Info.out
 |
 |-
 |/data/smahaffey/iDecoder/scripts/log
-|*.log
+|.log
 |Check these after every run
 |-
 |
-|*.bad
+|.bad
 |Check these after every run
 |}
 
