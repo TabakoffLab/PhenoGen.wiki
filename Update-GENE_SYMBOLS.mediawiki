@@ -1,2 +1,1 @@
-
-[[Go back to Database Update Procedures|Database update procedures]]
+[[Database update procedures]]
