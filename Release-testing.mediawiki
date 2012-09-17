@@ -1,3 +1,9 @@
 === This page describes tests required for a new release of PhenoGen===
+====Table Counts====
+
+Run the script checkTableCounts.pl to find counts of key tables on development, test and production.
+The output will be in a wiki format so paste below, together with the date run.
+
+=====17 September 2012=====
 
 [[Release Procedures|Go back to Release Procedures]]
