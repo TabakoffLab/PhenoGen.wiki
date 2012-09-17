@@ -207,7 +207,9 @@ The CodeLink files must be in the following format:
 *The first two letters of the filename indicate the species
 *Multiple entries within one column should be delimited by '///'
 *If the chromosome field is larger than 9 characters (i.e., because it is something like 'Un|NW_20823'), the chromosome field will not be loaded. All other fields in that record will be loaded though.
-*The columns should be in the following order:
+
+
+The columns should be in the following order:
 #Probe Name
 #NCBI Accession
 #UniGene ID
