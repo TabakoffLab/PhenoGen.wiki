@@ -2,6 +2,7 @@
 
 # [[Log in as SYSDBA]]
 # [[Add Tablespace File]]
+# [[tnsnames.ora file]]
 
 
 
