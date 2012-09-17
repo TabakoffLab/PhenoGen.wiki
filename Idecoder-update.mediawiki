@@ -324,11 +324,11 @@ vi ~/iDecoder/log/*.log
 vi ~/iDecoder/log/*.bad 
 </pre>
 Make sure no errors occurred.
-===Comments===
+====Comments====
 #11/21/11 -- Not sure if this is a problem anymore: updateLocations.sql may generate an error -- check the log file. If so, update the locations values for those identifiers that contain them. See sql/updateLocations.sql for the script.
 #Just FYI -- nothing needs to be done -- A new table called PUBLIC_EXPERIMENTS was added to store the IDs of the experiments whose arrays are available to all registered users. A file called PUBLIC_EXPERIMENTS.sql exists in the $ADMIN/schemaDefinition directory which creates the table in the database.
 #??? Still need to do this? -- it was necessary because Laura got location information differently than what iDecoder data sources gave us. But I don't think we need to do it anymore. -- update location and gene symbol information for Laura by running ~/sql/mouseInfo.sql and ~/sql/ratInfo.sql
-===New eQTLs===
+====New eQTLs====
 If Laura has re-calculated eQTLs (or initially calculated for a new tissue, for example), you will need to do the following:
 #update the expression_qtls table with instructions in the Expression_QTLs table population section here
 [[Update EXPRESSION_QTLS]]
@@ -340,7 +340,7 @@ If Laura has re-calculated eQTLs (or initially calculated for a new tissue, for 
  ~/sql/addExpressionQTLInfo.sql
 </pre>
 
-
+====Final Steps====
 start 
 <pre>
 ~/sql/identifier_links3_table.sql
