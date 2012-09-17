@@ -311,30 +311,36 @@ The directory structure is as follows:
 |}
 
 There may be BAD files left over from a prior run. If these need to be retained, move them to another directory; the loadAll.sh script deletes all files with a ".bad" extension.
+
+
 Run loadAll.sh from the current directory. You must supply the ORACLE_SID and the INIA password as arguments. The ORACLE_SID can be either dev, test, or prod. The script does not generate its own log, so redirect output to a file:
 <pre>
 $ ./loadAll.sh dev password > ../log/loadAllDev.log
 </pre>
 The script runs sqlldr for each of the input files and then runs sqlplus to move the data into the final tables. It takes about an hour to run.
+Next, edit the log and bad files:
 <pre>
 vi ~/iDecoder/log/*.log
 vi ~/iDecoder/log/*.bad 
 </pre>
-Make sure no errors occurred
-11/21/11 -- Not sure if this is a problem anymore:
-updateLocations.sql may generate an error -- check the log file. If so, update the locations values for those identifiers that contain them. See sql/updateLocations.sql for the script.
-Just FYI -- nothing needs to be done -- A new table called PUBLIC_EXPERIMENTS was added to store the IDs of the experiments whose arrays are available to all registered users. A file called PUBLIC_EXPERIMENTS.sql exists in the $ADMIN/schemaDefinition directory which creates the table in the database.
-??? Still need to do this? -- it was necessary because Laura got location information differently than what iDecoder data sources gave us. But I don't think we need to do it anymore. -- update location and gene symbol information for Laura by running ~/sql/mouseInfo.sql and ~/sql/ratInfo.sql
+Make sure no errors occurred.
+===Comments===
+#11/21/11 -- Not sure if this is a problem anymore: updateLocations.sql may generate an error -- check the log file. If so, update the locations values for those identifiers that contain them. See sql/updateLocations.sql for the script.
+#Just FYI -- nothing needs to be done -- A new table called PUBLIC_EXPERIMENTS was added to store the IDs of the experiments whose arrays are available to all registered users. A file called PUBLIC_EXPERIMENTS.sql exists in the $ADMIN/schemaDefinition directory which creates the table in the database.
+#??? Still need to do this? -- it was necessary because Laura got location information differently than what iDecoder data sources gave us. But I don't think we need to do it anymore. -- update location and gene symbol information for Laura by running ~/sql/mouseInfo.sql and ~/sql/ratInfo.sql
+===New eQTLs===
 If Laura has re-calculated eQTLs (or initially calculated for a new tissue, for example), you will need to do the following:
-update the expression_qtls table with instructions in the Expression_QTLs table population section here
+#update the expression_qtls table with instructions in the Expression_QTLs table population section here
 [[Update EXPRESSION_QTLS]]
 
-Update the gene_symbols table with instructions in the Gene_symbols table population section here [[Update GENE_SYMBOLS]]
+#Update the gene_symbols table with instructions in the Gene_symbols table population section here [[Update GENE_SYMBOLS]]
 
-Add new gene symbols and links to probeset ids from the expression_qtls table by running
+#Add new gene symbols and links to probeset ids from the expression_qtls table by running
 <pre>
  ~/sql/addExpressionQTLInfo.sql
 </pre>
+
+
 start 
 <pre>
 ~/sql/identifier_links3_table.sql
