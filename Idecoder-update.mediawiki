@@ -121,7 +121,7 @@ At this time, these chips aren't annotated with iDecoder because we don't suppor
 [[Idecoder Update|Top]]
 
 =====Human data files=====
-#Go to the Ensembl BioMart Tool page
+#Go to [[http://www.biomart.org/biomart/martview|Ensembl BioMart Tool page]]
 #Choose Ensembl Genes (Sanger)
 #Choose Homo sapiens genes
 #Click on Attributes link on left
@@ -134,7 +134,7 @@ At this time, these chips aren't annotated with iDecoder because we don't suppor
 #Repeat above steps with Ensembl Transcript ID (instead of Ensembl Gene ID) and save to Hs_Ensembl_Transcripts.csv
 #Repeat above steps with only Ensembl Gene ID and Ensembl Transcript ID selected and save as Hs_link_GtoTS.csv 
 =====Mouse data files=====
-#Go to the Ensembl BioMart Tool page
+#Go to [[http://www.biomart.org/biomart/martview|Ensembl BioMart Tool page]]
 #Choose Ensembl Genes (Sanger)
 #Choose Mus Musculus genes
 #Click on Attributes link on left
@@ -147,7 +147,7 @@ At this time, these chips aren't annotated with iDecoder because we don't suppor
 #Repeat above steps with Ensembl Transcript ID (instead of Ensembl Gene ID) and save to Mm_Ensembl_Transcripts.csv
 #Repeat above steps with only Ensembl Gene ID and Ensembl Transcript ID selected and save as Mm_link_GtoTS.csv 
 =====Rat data files=====
-#Go to the Ensembl BioMart Tool page
+#Go to [[http://www.biomart.org/biomart/martview|Ensembl BioMart Tool page]]
 #Choose Ensembl Genes (Sanger)
 #Choose Rattus norvegicus genes
 #Click on Attributes link on left
