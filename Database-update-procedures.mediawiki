@@ -3,6 +3,7 @@
 #[[IDecoder Update|IDecoder Update]]
 #[[Update EXON_IDENTIFIERS|Update EXON_IDENTIFIERS]]
 #[[Update GENE_SYMBOLS|Update GENE_SYMBOLS]]
+#[[Update EXPRESSION_QTLS|Update EXPRESSION_QTLS]]
 #[[Copy Database Tables]]
 
 [[Release Procedures|Go back to Release Procedures]]
