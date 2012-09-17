@@ -330,12 +330,12 @@ Make sure no errors occurred.
 #??? Still need to do this? -- it was necessary because Laura got location information differently than what iDecoder data sources gave us. But I don't think we need to do it anymore. -- update location and gene symbol information for Laura by running ~/sql/mouseInfo.sql and ~/sql/ratInfo.sql
 ====New eQTLs====
 If Laura has re-calculated eQTLs (or initially calculated for a new tissue, for example), you will need to do the following:
-#update the expression_qtls table with instructions in the Expression_QTLs table population section here
+*update the expression_qtls table with instructions in the Expression_QTLs table population section: 
 [[Update EXPRESSION_QTLS]]
 
-#Update the gene_symbols table with instructions in the Gene_symbols table population section here [[Update GENE_SYMBOLS]]
+*Update the gene_symbols table with instructions in the Gene_symbols table population section: [[Update GENE_SYMBOLS]]
 
-#Add new gene symbols and links to probeset ids from the expression_qtls table by running
+*Add new gene symbols and links to probeset ids from the expression_qtls table by running
 <pre>
  ~/sql/addExpressionQTLInfo.sql
 </pre>
