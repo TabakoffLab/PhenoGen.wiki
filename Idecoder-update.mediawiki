@@ -327,9 +327,18 @@ Just FYI -- nothing needs to be done -- A new table called PUBLIC_EXPERIMENTS wa
 ??? Still need to do this? -- it was necessary because Laura got location information differently than what iDecoder data sources gave us. But I don't think we need to do it anymore. -- update location and gene symbol information for Laura by running ~/sql/mouseInfo.sql and ~/sql/ratInfo.sql
 If Laura has re-calculated eQTLs (or initially calculated for a new tissue, for example), you will need to do the following:
 update the expression_qtls table with instructions in the Expression_QTLs table population section here
+[[Update EXPRESSION_QTLS]]
+
 Update the gene_symbols table with instructions in the Gene_symbols table population section here [[Update GENE_SYMBOLS]]
-add new gene symbols and links to probeset ids from the expression_qtls table by running ~/sql/addExpressionQTLInfo.sql.
-start ~/sql/identifier_links3_table.sql
+
+Add new gene symbols and links to probeset ids from the expression_qtls table by running
+<pre>
+ ~/sql/addExpressionQTLInfo.sql
+</pre>
+start 
+<pre>
+~/sql/identifier_links3_table.sql
+</pre>
 update iDecoderDoc.jsp with the statistics and date of the update
 update $WEB/common/siteVersion.jsp with the statistics and date of the update
 start ~/sql/validateObjects.sql to compute statistics on all tables and indexes -- takes about 30 minutes
