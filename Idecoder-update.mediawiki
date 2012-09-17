@@ -341,17 +341,17 @@ If Laura has re-calculated eQTLs (or initially calculated for a new tissue, for 
 </pre>
 
 ====Final Steps====
-start 
+*start 
 <pre>
 ~/sql/identifier_links3_table.sql
 </pre>
-update iDecoderDoc.jsp with the statistics and date of the update
-update $WEB/common/siteVersion.jsp with the statistics and date of the update
-start ~/sql/validateObjects.sql to compute statistics on all tables and indexes -- takes about 30 minutes
-create the master reference set files required for SPIA (Sorin's pathway) R program:
-Edit the RefSetCreator program in $SRC/edu/ucdenver/ccp/iDecoder directory and un-comment any calls.
-Run the RefSetCreator program in $SRC/edu/ucdenver/ccp/iDecoder directory using 'ant runRefSetCreator'. This creates files in /Users/chornbak/Desktop/ReferenceFiles directory. This takes 6 hours!!!
-copy the xxx_Final files to ~/userFiles/public/GeneLists/ReferenceFiles directory on both stan and amc-kenny 
+*update iDecoderDoc.jsp with the statistics and date of the update
+*update $WEB/common/siteVersion.jsp with the statistics and date of the update
+*start ~/sql/validateObjects.sql to compute statistics on all tables and indexes -- takes about 30 minutes
+*create the master reference set files required for SPIA (Sorin's pathway) R program:
+*Edit the RefSetCreator program in $SRC/edu/ucdenver/ccp/iDecoder directory and un-comment any calls.
+*Run the RefSetCreator program in $SRC/edu/ucdenver/ccp/iDecoder directory using 'ant runRefSetCreator'. This creates files in /Users/chornbak/Desktop/ReferenceFiles directory. This takes 6 hours!!!
+*copy the xxx_Final files to ~/userFiles/public/GeneLists/ReferenceFiles directory on both stan and amc-kenny 
 ===Creating Java Web Start Application===
 Download latest version of JUNG
 Put jung-*, colt..., collections... jars into WEB-INF/lib AND into $PHENOGEN/lib -- need in both places because the jnlp file has to reference the lib directory because it can't reference WEB-INF/lib. AAGH!
