@@ -177,7 +177,7 @@ Either add the gunzip step to the FileGetter.java or unzip the .gz files in each
 Parse the files on stan
 cd $SRC/edu/ucdenver/ccp/iDecoder
 vi file.properties file to specify the list of files to be parsed.
-Review the file layouts for consistency with the last run, and if necessary, update the parsers using these instructions [[Idecoder Update#Adding New Parsers|Adding New Parsers]]
+Review the file layouts for consistency with the last run, and if necessary, update the parsers using these instructions [[Idecoder-update#wiki-Adding_New_Parsers|Adding New Parsers]]
 Run the parsers by running ant:
 <pre>
 $ ant -f $SRC/build.xml runParsers
