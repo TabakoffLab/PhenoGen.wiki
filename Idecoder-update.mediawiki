@@ -159,7 +159,7 @@ At this time, these chips aren't annotated with iDecoder because we don't suppor
 #Save file to $INPUT_FILES/Ensembl and call it Rn_Ensembl_Genes.csv
 #Repeat above steps with Ensembl Transcript ID (instead of Ensembl Gene ID) and save to Rn_Ensembl_Transcripts.csv
 #Repeat above steps with only Ensembl Gene ID and Ensembl Transcript ID selected and save as Rn_link_GtoTS.csv 
-====Other====
+====Flybase, MGI, NCBI, RGD & SwissProt====
 [[Idecoder Update|Top]]
 
 The code for automatically downloading annotation files from FlyBase, MGI, NCBI, RGD, and SwissProt is in a class located here: 
