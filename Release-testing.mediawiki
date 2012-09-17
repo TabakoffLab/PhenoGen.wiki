@@ -2,8 +2,71 @@
 ====Table Counts====
 
 Run the script checkTableCounts.pl to find counts of key tables on development, test and production.
-The output will be in a wiki format so paste below, together with the date run.
+The output will be MediaWiki format so paste below, together with the date run.  Keep several dates for comparison.
 
 =====17 September 2012=====
+{|border="1" cellpadding="5"
+|-
+! scope="col" | Table Name
+! scope="col" | Development
+! scope="col" | Test
+! scope="col" | Production
+|-
+|IDENTIFIERS
+|6083119
+|6083343
+|6083343
+|-
+|IDENTIFIER_LINKS3
+|18929656
+|18931064
+|18931064
+|-
+|HERITABILITY
+|4732361
+|4732361
+|4732361
+|-
+|EXON_IDENTIFIERS
+|26996922
+|26996922
+|26996922
+|-
+|AFFY_EXON_PROBES
+|8765410
+|8765410
+|8765410
+|-
+|AFFY_EXON_PROBESET
+|3008049
+|3008049
+|3008049
+|-
+|GENE_SYMBOLS
+|909718
+|669108
+|669108
+|-
+|EXPRESSION_QTLS
+|2993794
+|3909377
+|3909377
+|-
+|SNPS
+|2188
+|2188
+|2188
+|-
+|LOCATION_SPECIFIC_EQTL
+|161331873
+|161331873
+|161331873
+|-
+|PROBESETS
+|2540520
+|2513303
+|2513303
+|-
+|}
 
 [[Release Procedures|Go back to Release Procedures]]
