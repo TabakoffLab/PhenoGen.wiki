@@ -9,13 +9,14 @@ scp chornbak@stan://Users/chornbak/Downloads/Mouse_GeneSymbols.csv .
 scp chornbak@stan://Users/chornbak/Downloads/Rat_GeneSymbols.csv .
 </pre>
 
-last time, Laura saved them as 'Mac csv', so I had to:
+Last time, Laura saved them as 'Mac csv', so I had to:
 *move them to stan
 *open in Excel and click the column headers and set the format to TEXT -- otherwise it thinks they are dates!
 *save as Windows csv
 *copy them back to phenogen
 *remove the ^M with: tr -d '\r' < fileName > newFileName 
 
+Next, 
 
 *vi gene_symbols_Mm.ctl and gene_symbols_Rn.ctl and change the file names and the field names
 *export ORACLE_SID=dev
