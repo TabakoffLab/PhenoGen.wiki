@@ -2,6 +2,7 @@
 
 ===Here you will find documentation for the PhenoGen website.===
 
+#[[Installation]]
 #[[Code Documentation]]
 #[[Release Procedures]]
 #[[Database Administration]]
