@@ -96,7 +96,7 @@ Download the following files into $INPUT_FILES/Affymetrix:
 </pre>
 ====CodeLink====
 [[Idecoder Update|Top]]
-
+[[CodeLink main page|http://www5.amershambiosciences.com/aptrix/upp01077.nsf/Content/codelink_gene_lists]]
 * Download UniSet Mouse I
 * Download Mouse Whole Genome
 * Download Rat Whole Genome
