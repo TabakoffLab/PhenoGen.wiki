@@ -1,4 +1,3 @@
-
 To print out a specific line (line x) in a file:
 
 sed -n 'x+1q;xp' 
