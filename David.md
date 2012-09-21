@@ -1,3 +1,2 @@
 
-
-[[Future Directions|Go Back to Future Directions]]
+[[Go Back to Future Directions|Future Directions]]
