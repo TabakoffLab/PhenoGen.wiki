@@ -1,0 +1,21 @@
+Looking at the possibility of using [[David|http://david.abcc.ncifcrf.gov/home.jsp]] instead of or in addition to IDecoder.
+
+We can download text files from here: [[http://david.abcc.ncifcrf.gov/knowledgebase/knowledgebaseRequest.jsp]].  You have to log in to download the files.
+
+You can choose the species and a central identifier.  Also you can check some annotation categories.  I have been checking all of **General Annotations** and **Main_Accessions**. You are allowed to check a maximum of 10 annotation categories.
+
+For example, when I chose the Central Identifier as "AFFYMETRIX_EXON_GENE_ID", I received the following files:
+*AFFYMETRIX_EXON_GENE_ID2CHROMOSOME.txt			
+*AFFYMETRIX_EXON_GENE_ID2ENTREZ_GENE_ID.txt		
+*AFFYMETRIX_EXON_GENE_ID2PIR_SUMMARY.txt
+*AFFYMETRIX_EXON_GENE_ID2CYTOBAND.txt			
+*AFFYMETRIX_EXON_GENE_ID2ENTREZ_GENE_SUMMARY.txt		
+*AFFYMETRIX_EXON_GENE_ID2SP_COMMENT.txt
+*AFFYMETRIX_EXON_GENE_ID2DAVID_GENE_NAME.txt		
+*AFFYMETRIX_EXON_GENE_ID2HOMOLOGOUS_GENE.txt		
+*AFFYMETRIX_EXON_GENE_ID2TAX_ID.txt
+*AFFYMETRIX_EXON_GENE_ID2ENSEMBL_GENE_ID.txt		
+*AFFYMETRIX_EXON_GENE_ID2OFFICIAL_GENE_SYMBOL.txt
+
+
+[[Go Back to Future Directions|Future Directions]]
