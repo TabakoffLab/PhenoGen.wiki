@@ -87,4 +87,4 @@ The two columns identifier and identifier_source will together be unique.  id_nu
 #WORMPEP_ID
 #ZFIN_ID
 
-[[Future Directions|Go Back to Future Directions]]
+[[Go Back to Future Directions]]
