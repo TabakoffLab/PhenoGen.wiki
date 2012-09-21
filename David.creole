@@ -35,7 +35,7 @@ The DAVID_GENE_NAME file is interesting.  It has, as the second column, a name f
 
 How could we use these files?
 #Download files for every possible central identifier.
-## Perhaps not every possible central identifier.
+##Perhaps not every possible central identifier.
 #Create a table DAVID_IDENTIFIERS with the unique DAVID_GENE_NAME and a unique number DAVID_ID for each David Name
 #Create a table OTHER_IDENTIFIERS with all of the other identifiers, together with the source of the identifier identifier_source and a unique ID_number based on the identifier and the source.  
 #
