@@ -29,8 +29,53 @@ For example, when I chose the Central Identifier as "AFFYMETRIX_EXON_GENE_ID", I
 #AFFYMETRIX_EXON_GENE_ID2DAVID_GENE_NAME.txt				
 #AFFYMETRIX_EXON_GENE_ID2TAX_ID.txt	
 
-It seems that the last two - DAVID_GENE_NAME and TAX_ID files - are additional.
+Note that there are two extra files - 11 files and 9 requested annotations.
 
 The DAVID_GENE_NAME file is interesting.  It has, as the second column, a name for the gene.  However, the same name can match multiple AFFYMETRIX ID's.  I view this as identifying the "connected component".  That is, it specifies a unique gene that can have many other ID's.
+
+How could we use these files?
+#Download files for every possible central identifier.
+#Create a table with the unique DAVID_GENE_NAMEs and a unique number ID for each David Name
+#Create a table with all of the other identifiers, together with the source of the identifier and a unique ID number based on the identifier and the source.  This is not the same as the unique David ID
+#
+
+List of all possible ID sources:
+
+#AFFYMETRIX_3PRIME_IVT_ID
+#AFFYMETRIX_EXON_GENE_ID
+#AFFYMETRIX_SNP_ID
+#AGILENT_CHIP_ID
+#AGILENT_ID
+#AGILENT_OLIGO_ID
+#ENSEMBL_GENE_ID
+#ENSEMBL_TRANSCRIPT_ID
+#ENTREZ_GENE_ID
+#FLYBASE_GENE_ID
+#FLYBASE_TRANSCRIPT_ID
+#GENBANK_ACCESSION
+#GENOMIC_GI_ACCESSION
+#GENPEPT_ACCESSION
+#ILLUMINA_ID
+#IPI_ID
+#MGI_ID
+#OFFICIAL_GENE_SYMBOL
+#PFAM_ID
+#PIR_ID
+#PROTEIN_GI_ACCESSION
+#REFSEQ_GENOMIC
+#REFSEQ_MRNA
+#REFSEQ_PROTEIN
+#REFSEQ_RNA
+#RGD_ID
+#SGD_ID
+#TAIR_ID
+#UCSC_GENE_ID
+#UNIGENE
+#UNIPROT_ACCESSION
+#UNIPROT_ID
+#UNIREF100_ID
+#WORMBASE_GENE_ID
+#WORMPEP_ID
+#ZFIN_ID
 
 [[Future Directions|Go Back to Future Directions]]
