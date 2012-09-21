@@ -1,6 +1,6 @@
 Looking at the possibility of using [[David|http://david.abcc.ncifcrf.gov/home.jsp]] instead of or in addition to IDecoder.
 
-We can download text files from here: [[http://david.abcc.ncifcrf.gov/knowledgebase/knowledgebaseRequest.jsp]].  You have to log in to download the files.
+We can download text files from here: [[Request Knowledgbase Files|http://david.abcc.ncifcrf.gov/knowledgebase/knowledgebaseRequest.jsp]].  You have to log in to download the files.
 
 You can choose the species and a central identifier.  Also you can check some annotation categories.  I have been checking all of **General Annotations** and **Main_Accessions**. You are allowed to check a maximum of 10 annotation categories.  So I checked the following Annotations:
 
