@@ -18,4 +18,4 @@ For example, when I chose the Central Identifier as "AFFYMETRIX_EXON_GENE_ID", I
 *AFFYMETRIX_EXON_GENE_ID2OFFICIAL_GENE_SYMBOL.txt
 
 
-[[Go Back to Future Directions|Future Directions]]
+[[Future Directions|Go Back to Future Directions]]
