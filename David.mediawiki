@@ -2,7 +2,19 @@ Looking at the possibility of using [[David|http://david.abcc.ncifcrf.gov/home.j
 
 We can download text files from here: [[http://david.abcc.ncifcrf.gov/knowledgebase/knowledgebaseRequest.jsp]].  You have to log in to download the files.
 
-You can choose the species and a central identifier.  Also you can check some annotation categories.  I have been checking all of **General Annotations** and **Main_Accessions**. You are allowed to check a maximum of 10 annotation categories.
+You can choose the species and a central identifier.  Also you can check some annotation categories.  I have been checking all of **General Annotations** and **Main_Accessions**. You are allowed to check a maximum of 10 annotation categories.  So I checked the following Annotations:
+
+#Chromosome
+#Cytoband
+#Entrez_gene_summary
+#Homologous_gene
+#Official_Gene_Symbol
+#PIR_Summary
+#SP_Comment
+#ENSEMBL_GENE_ID
+#ENTREZ_GENE_ID
+
+After clicking **Submit** you get an email that allows you to download a zip file containing more files.
 
 For example, when I chose the Central Identifier as "AFFYMETRIX_EXON_GENE_ID", I received the following files:
 *AFFYMETRIX_EXON_GENE_ID2CHROMOSOME.txt			
@@ -17,5 +29,6 @@ For example, when I chose the Central Identifier as "AFFYMETRIX_EXON_GENE_ID", I
 *AFFYMETRIX_EXON_GENE_ID2ENSEMBL_GENE_ID.txt		
 *AFFYMETRIX_EXON_GENE_ID2OFFICIAL_GENE_SYMBOL.txt
 
+It seems that the DAVID_GENE_NAME and TAX_ID files are additional.
 
 [[Future Directions|Go Back to Future Directions]]
