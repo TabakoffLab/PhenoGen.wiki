@@ -47,6 +47,7 @@ How could we use these files?
 The two columns identifier and identifier_source will together be unique.  id_number will be unique.  There may be many records with the same david_id.  Those records with the same david_id should be considered to be the same gene.
 *We'll have to figure out what to do if a user enters an ID for a gene that is not unique and that corresponds to multiple david_ids.  
 *But the basic idea will be that genes will have a unique david_id.
+*From the david id, we can get all other corresponding id's without a search.
 
 =====List of all possible ID sources:=====
 
