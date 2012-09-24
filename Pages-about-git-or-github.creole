@@ -37,6 +37,10 @@ What is Jenkins?
 #reStructuredText
 
 [[Markdown|http://daringfireball.net/projects/markdown/syntax]]
+
+[[https://github.com/blog/699-making-github-more-open-git-backed-wikis]]
+
+
 ===How to integrate a GitHub wiki into the main project===
 
 [[How to integrate a GitHub wiki into the main project|http://stackoverflow.com/questions/6941688/how-to-integrate-a-github-wiki-into-the-main-project]]
