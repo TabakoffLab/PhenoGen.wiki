@@ -86,4 +86,8 @@ For teams that have set up a culture of shipping, who push to production every d
 
 [[testingStuff]]
 
+===Git fetch and merge versus pull===
+
+[[http://longair.net/blog/2009/04/16/git-fetch-and-merge/]]
+
 [[Back to Home|Home]]
