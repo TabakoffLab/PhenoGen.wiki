@@ -4,4 +4,6 @@
 
 [[Link to Scott Chacon's Workflow|http://scottchacon.com/2011/08/31/github-flow.html]]
 
+[[Simpler Workflow|http://nvie.com/posts/a-successful-git-branching-model/]]
+
 [[Back to Home|Home]]
