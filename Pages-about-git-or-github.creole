@@ -7,6 +7,17 @@ What is Jenkins?
 
 [[Meet Jenkins|https://wiki.jenkins-ci.org/display/JENKINS/Meet+Jenkins]]
 
+===Editiing Git Wikis===
+
+#AsciiDoc
+#Creole
+#Markdown
+#MediaWiki
+#Org-mode
+#Pod
+#RDoc
+#Textile
+#reStructuredText
 
 ===Git Clients===
 
