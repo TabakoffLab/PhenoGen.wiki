@@ -28,6 +28,9 @@ What is Jenkins?
 Not sure if you can set the default editing:
 
 [[github wiki - set a format as default|https://groups.google.com/forum/?fromgroups=#!topic/github/1vGiPr-Gk-A]]
+
+[[https://github.com/github/gollum/issues/245]]
+
 #AsciiDoc
 #Creole
 #Markdown
