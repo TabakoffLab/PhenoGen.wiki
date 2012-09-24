@@ -36,6 +36,10 @@ What is Jenkins?
 #Textile
 #reStructuredText
 
+===How to integrate a GitHub wiki into the main project===
+
+[[How to integrate a GitHub wiki into the main project|http://stackoverflow.com/questions/6941688/how-to-integrate-a-github-wiki-into-the-main-project]]
+
 ==Git Clients==
 
 
