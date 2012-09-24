@@ -25,6 +25,8 @@ For teams that have set up a culture of shipping, who push to production every d
 
 [[git-flow|http://nvie.com/posts/a-successful-git-branching-model/]]
 
+[[stuff about no ff|http://sandofsky.com/blog/git-workflow.html]]
+
 [[Another flow|https://docs.google.com/file/d/0B5_-_q4j54cgYjVhYWZjN2UtOTQ4My00N2JjLTk2YWEtODljZWQyYTBkNDEx/edit?pli=1&hl=en_US]]
 
 [[Back to Home|Home]]
