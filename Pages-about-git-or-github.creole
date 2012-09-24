@@ -2,6 +2,13 @@ This page compiles different information about git or github
 
 ==Git Books==
 [[Pro Git Book|http://git-scm.com/book]]
+
+==Notifications==
+
+Strange behavior regarding notifications:
+
+[[Not getting github notifications|http://alexking.org/blog/2011/11/28/not-getting-github-notifications]]
+
 ==Jenkins==
 What is Jenkins?
 
