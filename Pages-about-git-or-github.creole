@@ -90,4 +90,6 @@ For teams that have set up a culture of shipping, who push to production every d
 
 [[http://longair.net/blog/2009/04/16/git-fetch-and-merge/]]
 
+[[http://stackoverflow.com/questions/292357/whats-the-difference-between-git-pull-and-git-fetch]]
+
 [[Back to Home|Home]]
