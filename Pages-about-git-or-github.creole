@@ -74,6 +74,8 @@ For teams that have set up a culture of shipping, who push to production every d
 
 [[more git-flow|http://yakiloo.com/getting-started-git-flow/]]
 
+[[git-flow with SourceTree|http://blog.sourcetreeapp.com/2012/08/01/smart-branching-with-sourcetree-and-git-flow/]]
+
 [[stuff about no ff|http://sandofsky.com/blog/git-workflow.html]]
 
 [[Another flow|https://docs.google.com/file/d/0B5_-_q4j54cgYjVhYWZjN2UtOTQ4My00N2JjLTk2YWEtODljZWQyYTBkNDEx/edit?pli=1&hl=en_US]]
