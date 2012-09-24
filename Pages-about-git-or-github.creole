@@ -9,6 +9,8 @@ Strange behavior regarding notifications:
 
 [[Not getting github notifications|http://alexking.org/blog/2011/11/28/not-getting-github-notifications]]
 
+I created a new team called notifications to test this.
+
 ==Jenkins==
 What is Jenkins?
 
