@@ -1,3 +1,12 @@
+===Jenkins===
+What is Jenkins?
+[[Jenkins main page|http://jenkins-ci.org/]]
+[[Meet Jenkins|https://wiki.jenkins-ci.org/display/JENKINS/Meet+Jenkins]]
+
+===Git Clients===
+
+
+
 ===Workflows===
 
 
