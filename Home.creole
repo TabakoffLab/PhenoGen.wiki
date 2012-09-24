@@ -9,4 +9,4 @@
 #[[System Administration]]
 #[[External Utilities]]
 #[[Possible Future Directions|Possible Future Directions]]
-#[[Pages about git or github]]
+#[[Information about git or github]]
