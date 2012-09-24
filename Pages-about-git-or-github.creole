@@ -25,7 +25,9 @@ What is Jenkins?
 [[Link about wiki notification options|http://stackoverflow.com/questions/8407917/how-can-you-track-or-be-notified-of-changes-to-github-wikis]]
 
 ===Editing Git Wikis===
+Not sure if you can set the default editing:
 
+[[github wiki - set a format as default|https://groups.google.com/forum/?fromgroups=#!topic/github/1vGiPr-Gk-A]]
 #AsciiDoc
 #Creole
 #Markdown
