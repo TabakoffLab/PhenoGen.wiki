@@ -1,3 +1,5 @@
+This page compiles different information about git or github
+
 ==Git Books==
 [[Pro Git Book|http://git-scm.com/book]]
 ==Jenkins==
