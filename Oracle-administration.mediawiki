@@ -1,8 +1,11 @@
 ===This page is to document Oracle Administration tasks===
 
-# [[Log in as SYSDBA]]
+# [[Log in as SYSDBA|Log in as SYSDBA]]
 # [[Add Tablespace File]]
 # [[tnsnames.ora file]]
+# to check uptime:
+ select instance_name, startup_time from v$instance
+
 
 
 
