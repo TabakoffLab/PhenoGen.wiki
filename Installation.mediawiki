@@ -1,0 +1,9 @@
+There are a number of steps required to setup the site.
+----
+
+# Install required software
+##[[Install R]]
+# Copy Phenogen files to Tomcat/webapps directory
+# Configure files
+# Compile
+
