@@ -6,7 +6,7 @@ To install a new package for R:
 # R
 # run the following or substitute biocLite(c('simpleaffy',...) for biocLite(c('nameOfPackage'))
 
-
+Bioconductor Packages:
 ```source('http://www.bioconductor.org/biocLite.R')
 biocLite()
 biocLite(c('simpleaffy','drosgenome1.db','drosgenome1cdf','drosgenome1probe','mouse4302.db',
@@ -16,3 +16,9 @@ biocLite(c('simpleaffy','drosgenome1.db','drosgenome1cdf','drosgenome1probe','mo
 'rae230acdf', 'gplots', 'hgu133plus2cdf', 'qtl', 'altcdfenvs', 'MoExExonProbesetLocation', 'SPIA',
 'RaExExonProbesetLocation','marray','limma','affyPLM','vsn','multtest','marray')) 
 ```
+
+Cran Packages:
+XML
+gdata
+gplots
+corpcor
