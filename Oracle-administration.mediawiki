@@ -5,7 +5,8 @@
 # [[tnsnames.ora file]]
 # to check uptime:
  select instance_name, startup_time from v$instance
-
+# to define the editor as vi: within sql type
+ define _editor=vi
 
 
 
