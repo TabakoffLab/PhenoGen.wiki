@@ -97,6 +97,8 @@ Download the following files into $INPUT_FILES/Affymetrix:
 ====CodeLink====
 [[Idecoder Update|Top]]
 
+CodeLink is out of business, so the following link no longer works:
+
 [[CodeLink main page|http://www5.amershambiosciences.com/aptrix/upp01077.nsf/Content/codelink_gene_lists]]
 
 * Download UniSet Mouse I
