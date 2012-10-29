@@ -7,5 +7,33 @@ Change the following lines at the begining of the file if installed to a differe
    G_SrcDir <<- '/usr/share/tomcat/webapps/PhenoGen/R_src/'
    G_WriteLogFile <<- '/usr/share/tomcat/logs/WriteLogs.txt'
 </pre>
+# /AppRoot/WEB_INF/web.xml
+Change paths and variables to match files and paths for external software and connections.
+web.xml.example contains all variables that must be specified.  Change the variables between 
+<pre>
+ <-- Change the following four parameters when creating a new environment -->
+</pre>
+and 
+<pre>
+ <-- The rest of these parameters should never change -->
+</pre>
+[[WEB XML Details]]
+# /AppRoot/WEB-INF/log4j.properties
+Example File: /AppRoot/WEB-INF/log4j.properties.example
+<BR>
+Controls file names and sizes for log files for the application.  To accept defaults just rename the example.
+# /AppRoot/web/common/dbProperties/
+## ensembl_local.properties - Stores connection info for a local copy of the Ensembl database.  See ensembl_local.properties.example
+## ensemblHuman.properties - Stores connection info for the main Ensembl database.  See ensemblHuman.properties.example
+## ensemblMouse.properties - Stores connection info for the main Ensembl database.  See ensemblMouse.properties.example
+## ensemblRat.properties - Stores connection info for the main Ensembl database.  See ensemblRat.properties.example
+## jacksonMgd.properties - Stores connection info for the Jackson Labs Database.  See jacksonMgd.properties.example and contact Jackson Labs for a username and password.
+## Dev.properties - Stores connection info for a the local Oracle database to run the site.  See Dev.properties.example and see sql directory for sql scripts to setup DB.
+
+# AppRoot/src/build.xml and build.properties - May need to change paths in build.properties if installing to a different location and need to change the tomcat password and possibly user.  Otherwise rename *.example to the correct file name.
+
+# AppRoot/web/common/closingHeadTags.jsp - Install Google Analytics Code here if desired it is included on all pages.
+
+
 
 [[Installation|Back to Installation]]
