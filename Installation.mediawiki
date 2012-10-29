@@ -1,9 +1,12 @@
 There are a number of steps required to setup the site.
 ----
-
+# Checkout Phenogen files to Tomcat/webapps directory
 # Install required software
 ##[[Install R]]
-# Copy Phenogen files to Tomcat/webapps directory
+##[[JHDF5]]
+##[[AffyPowerTools]]
+# Download and install additional datafiles
+## Affy Power Tools Probeset Files
 # Configure files
 # Compile
 
