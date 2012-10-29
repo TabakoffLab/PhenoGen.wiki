@@ -1,0 +1,8 @@
+Create the following:
+<pre>
+AppRoot/tmpData
+AppRoot/tmpData/geneData
+AppRoot/tmpData/regionData
+AppRoot/userFiles
+AppRoot/LODPlots (Either need to download images or create your own)
+</pre>
