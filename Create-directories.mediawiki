@@ -1,10 +1,16 @@
 Create the following:
+
 <pre>
 AppRoot/tmpData
 AppRoot/tmpData/geneData
 AppRoot/tmpData/regionData
 AppRoot/userFiles
 AppRoot/LODPlots (Either need to download images or create your own)
+</pre>
+Note: Links/Aliases/Shortcuts may be used if files are stored in a different location.
+for example to link to LODPlots
+<pre>
+ln -s /path/to/LODPlots
 </pre>
 
 [[Installation|Back to Installation]]
