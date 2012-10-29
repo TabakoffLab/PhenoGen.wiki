@@ -10,10 +10,7 @@ There are a number of steps required to setup the site.
 ##[[Insall Circos]]
 # Download and install additional datafiles
 ## Affy Power Tools Probeset Files
-## Create Directories
-* AppRoot/tmpData
-* AppRoot/tmpData/geneData , AppRoot/tmpData/regionData
-* AppRoot/userFiles
+## [[Create Directories]]
 # [[Configure files]]
 # [[Compile]]
 
