@@ -1,13 +1,19 @@
 There are a number of steps required to setup the site.
 ----
-# Checkout Phenogen files to Tomcat/webapps directory
+# [[Checkout from GitHub]]
 # Install required software
 ##[[Install R]]
+##[[Install Perl]]
 ##[[JHDF5]]
 ##[[AffyPowerTools]]
+##[[Install Ensembl Perl API]]
+##[[Insall Circos]]
 # Download and install additional datafiles
 ## Affy Power Tools Probeset Files
 ## Create Directories
+* AppRoot/tmpData
+* AppRoot/tmpData/geneData , AppRoot/tmpData/regionData
+* AppRoot/userFiles
 # [[Configure files]]
-# Compile
+# [[Compile]]
 
