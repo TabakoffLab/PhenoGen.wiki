@@ -7,3 +7,5 @@ Change the following lines at the begining of the file if installed to a differe
    G_SrcDir <<- '/usr/share/tomcat/webapps/PhenoGen/R_src/'
    G_WriteLogFile <<- '/usr/share/tomcat/logs/WriteLogs.txt'
 </pre>
+
+[[Installation|Back to Installation]]
