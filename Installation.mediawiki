@@ -7,6 +7,7 @@ There are a number of steps required to setup the site.
 ##[[AffyPowerTools]]
 # Download and install additional datafiles
 ## Affy Power Tools Probeset Files
+## Create Directories
 # [[Configure files]]
 # Compile
 
