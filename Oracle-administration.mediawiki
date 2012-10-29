@@ -3,6 +3,7 @@
 # [[Log in as SYSDBA|Log in as SYSDBA]]
 # [[Add Tablespace File]]
 # [[tnsnames.ora file]]
+# [[Check Connection Number and Source]]
 # to check uptime:
  select instance_name, startup_time from v$instance
 # to define the editor as vi: within sql type
