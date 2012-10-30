@@ -1,6 +1,6 @@
 Use source tree on development machines or git on servers to checkout.
 
-For SourceTree(clone repository):
+==For SourceTree(clone repository):==
 <pre>
 URL: https://username@github.com/TabakoffLab/PhenoGen.git
 Destination: /usr/share/tomcat/webapps/PhenoGen
@@ -12,9 +12,10 @@ Checkout branch: develop  (All development should occur on development except ho
 Recurse submodules: true
 </pre>
 
-For Git command line(Test and Prod):
+==For Git command line(Test and Prod):==
 
-*Update files from current branch(either develop or master) Note: We will generally try to keep master on compbio, but at the begining current files are in develop so it is checked out on compbio.  See switching branches for directions on moving from one branch to another.  PhenoGen will always be the master branch.
+===Update files from current branch(either develop or master)===
+Note: We will generally try to keep master on compbio, but at the begining current files are in develop so it is checked out on compbio.  See switching branches for directions on moving from one branch to another.  PhenoGen will always be the master branch.
 
 # Login as tomcat and cd to PhenoGen or PhenoGenTEST.
 # run
@@ -37,7 +38,7 @@ ex. git pull origin develop or git pull origin master
 </pre> 
 depending on the branch being used.
 
-*To switch to a branch:
+===To switch to a branch===
 
 # Login as tomcat and cd to PhenoGen or PhenoGenTEST.
 # run
