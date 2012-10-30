@@ -8,7 +8,7 @@ AppRoot/userFiles
 AppRoot/LODPlots (Either need to download images or create your own)
 </pre>
 Note: Links/Aliases/Shortcuts may be used if files are stored in a different location.
-for example to link to LODPlots
+for example to link to LODPlots, cd to the AppRoot directory and type
 <pre>
 ln -s /path/to/LODPlots
 </pre>
