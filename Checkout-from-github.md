@@ -1,6 +1,10 @@
 Use source tree on development machines or git on servers to checkout.
 
 For SourceTree(clone repository):
+
+If you already have the repository set up, remove the repository and create it again by cloning.
+
+
 <pre>
 URL: https://username@github.com/TabakoffLab/PhenoGen.git
 Destination: /usr/share/tomcat/webapps/PhenoGen
