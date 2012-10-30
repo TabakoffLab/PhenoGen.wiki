@@ -37,25 +37,29 @@ ex. git pull origin develop or git pull origin master
 </pre> 
 depending on the branch being used.
 
-*To switch to a branch
+*To switch to a branch:
+
 # Login as tomcat and cd to PhenoGen or PhenoGenTEST.
 # run
 <pre>
 git status
-</pre
+</pre>
 Check to make sure no files have been modified on compbio. Files will be listed as either modified, untracked(additional files not checked in), removed, etc. 
 
 If anything changed you can either discard:
-<pre>git checkout -- <file></pre>
+<pre>
+git checkout -- <file>
+</pre>
 or commit:
 <pre>
 git add <file>
 git commit
 </pre>
 
-Then checkout files from GitHub by using the following:  ???????????
+Then checkout files from GitHub by using the following:
 <pre>
-git checkout origin <branch> 
-ex. git checkout origin develop or git checkout origin master
+git checkout origin/<branch> 
 </pre> 
+ex. git checkout origin/develop or git checkout origin/master
+
 depending on the branch being used.
