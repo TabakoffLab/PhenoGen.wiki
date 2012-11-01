@@ -10,3 +10,8 @@
 #top
 
 [http://www.dba-oracle.com/t_monitoring_unix_cpu.htm Link about monitoring CPU]
+
+*cat /proc/cpuinfo
+*cat /proc/meminfo
+*free -m
+*free -g
