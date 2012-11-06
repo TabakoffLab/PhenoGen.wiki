@@ -1,0 +1,13 @@
+In order to make oracle release resources for inactive sessions the following needs to be enabled/created if it does not exist:
+
+<pre>
+alter system set resource_limit=true scope=both;
+create profile "INACT_SESS" limit IDLE_TIME 60;
+alter user INIA profile inact_sess;
+</pre>
+
+# enable resource limits by default this is disabled
+# creates a profile that defines a connection timeout
+# applies the profile to INIA user so sessions that exceed the timeout will be marked as sniped.
+
+Also need to run a task to get sniped PIDs and kill them.  This will clean up the OS processes left behind in the OS.
