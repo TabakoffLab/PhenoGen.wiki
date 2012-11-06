@@ -1,0 +1,23 @@
+==Start/Stop/Restart==
+===Development===
+Start:
+<pre>$TOMCAT/bin/startup.sh</pre>
+Stop:
+<pre>$TOMCAT/bin/shutdown.sh</pre>
+Restart:
+<pre>
+$TOMCAT/bin/shutdown.sh
+$TOMCAT/bin/startup.sh
+</pre>
+
+===Production===
+Restart tomcat: 
+<pre>sudo /etc/init.d/tomcat6 restart</pre>
+Stop tomcat: 
+<pre>sudo /etc/init.d/tomcat6 stop</pre>
+Start tomcat: 
+<pre>sudo /etc/init.d/tomcat6 start</pre>
+==Increase JVM memory limits==
+==Specify HDF5 library path==
+==View Log Files==
+
