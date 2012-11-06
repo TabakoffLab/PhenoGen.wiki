@@ -7,4 +7,6 @@ GROUP BY MACHINE, PROGRAM ORDER BY 1,2;
 
 Note: On Phenogen the connection count increases with use overtime.  Once it gets to 150 or higher connections will fail.  To fix restart tomcat: 
 <pre>sudo /etc/init.d/tomcat6 restart</pre>
-or see [[Tomcat Admin]].  This eliminates the built up connections.  Need to figure out why this happens either doesn't happen on test and dev or they get restarted often enough that we never notice.
+or see [[Tomcat Administration]].  This eliminates the built up connections.  Need to figure out why this happens either doesn't happen on test and dev or they get restarted often enough that we never notice.
+
+Back to [[Oracle administration]]
