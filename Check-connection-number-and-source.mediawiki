@@ -1,0 +1,10 @@
+Here's a query to show the number of connections and sources.  Maybe useful for troubleshooting and viewing increasing connection counts in the DB.
+<pre>
+SELECT MACHINE, PROGRAM, COUNT(*) FROM V$SESSION
+HAVING COUNT(*) > 1
+GROUP BY MACHINE, PROGRAM ORDER BY 1,2;
+</pre>
+
+Note: On Phenogen the connection count increases with use overtime.  Once it gets to 150 or higher connections will fail.  To fix restart tomcat: 
+<pre>sudo /etc/init.d/tomcat6 restart</pre>
+or see [[Tomcat Admin]].  This eliminates the built up connections.  Need to figure out why this happens either doesn't happen on test and dev or they get restarted often enough that we never notice.
