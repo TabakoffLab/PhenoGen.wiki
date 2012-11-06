@@ -11,3 +11,23 @@ alter user INIA profile inact_sess;
 # applies the profile to INIA user so sessions that exceed the timeout will be marked as sniped.
 
 Also need to run a task to get sniped PIDs and kill them.  This will clean up the OS processes left behind in the OS.
+
+possible script modified from [[http://askmeapps.blogspot.com/2008/06/sniped-sessions-shadow-processes.html]]
+Still need to test this script to make sure it will do what we need.
+<pre>
+#!/bin/sh
+tmpfile=/tmp/tmp.$$
+su - oracle -c /data/Ora11g/bin/sqlplus /nolog <<EOF
+connect / as sysdba
+spool kill_sniped_sessions.lst
+select p.spid from v\$process p,v\$session s
+where s.paddr=p.addr
+and s.status='SNIPED';
+spool off
+EOF
+for x in `cat /data/Ora11g/kill_sniped_sessions.lst | grep "^[0123456789]"`
+do
+kill -9 $x
+done
+rm /data/Ora11g/kill_sniped_sessions.lst
+</pre>
