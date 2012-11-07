@@ -1,0 +1,20 @@
+==Gene.jsp==
+==geneResults.jsp==
+==regionResults.jsp==
+==Circos Plots==
+==liftOver==
+Translates chromosome regions from one version or species to another.  Used to translate a human region to mouse/rat regions for viewing PhenoGen Data.
+
+Basic command line:
+<pre>
+./liftOver inputBedFile chainFile outputBedFile unMappedBedFile -minMatch=0.## -multiple -minChainT=# -minChainQ=#
+./liftOver in.bed hg19ToRn4.over.chain out.bed unMapped.bed -minMatch=0.1 -multiple -minChainT=10000 -minChainQ=10000
+</pre>
+
+Example line
+-reads in.bed translates Human regions to Rat v4 regions
+-outputs to out.bed,unMapped.bed
+-Requires ratio(# bases that match/size of region or 1.0 perfect, 0 no match) of 0.1 of bases in region to match
+-multiple means match multiple regions not just the single best
+-minChainT is the minimum length of the target that matches
+-minChainQ is the minimum length of the query that matches
