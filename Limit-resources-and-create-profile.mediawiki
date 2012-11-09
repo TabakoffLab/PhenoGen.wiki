@@ -10,24 +10,34 @@ alter user INIA profile inact_sess;
 # creates a profile that defines a connection timeout
 # applies the profile to INIA user so sessions that exceed the timeout will be marked as sniped.
 
-Also need to run a task to get sniped PIDs and kill them.  This will clean up the OS processes left behind in the OS.
+Also need to run a task to get sniped PIDs and kill them.  This will clean up the OS processes left behind in the OS.  Need to run following script as root.  Will setup a cron task for this purpose to run 2x a day.
 
-possible script modified from [[http://askmeapps.blogspot.com/2008/06/sniped-sessions-shadow-processes.html]]
-Still need to test this script to make sure it will do what we need.
+kill_sniped_proc.sh
+Script modified from [[http://askmeapps.blogspot.com/2008/06/sniped-sessions-shadow-processes.html]]
 <pre>
 #!/bin/sh
-tmpfile=/tmp/tmp.$$
-su - oracle -c /data/Ora11g/bin/sqlplus /nolog <<EOF
-connect / as sysdba
-spool kill_sniped_sessions.lst
-select p.spid from v\$process p,v\$session s
-where s.paddr=p.addr
-and s.status='SNIPED';
-spool off
-EOF
-for x in `cat /data/Ora11g/kill_sniped_sessions.lst | grep "^[0123456789]"`
+
+# Echo the start time
+echo "Start time: " `date`
+export ORACLE_SID=$1
+sqlplus system/$2 @get_sniped_proc.sql
+for x in `cat kill_sniped_sessions.lst | grep "^[0-9][0-9]*\s[^a-z]"`
 do
-kill -9 $x
+        echo "killing pid:" $x
+        kill -9 $x
 done
-rm /data/Ora11g/kill_sniped_sessions.lst
+rm kill_sniped_sessions.lst
 </pre>
+
+get_sniped_proc.sql
+<pre>
+spool kill_sniped_sessions.lst
+select p.spid from v$process p,v$session s
+where s.paddr=p.addr
+and s.status='SNIPED'
+order by p.spid;
+spool off
+QUIT
+</pre>
+
+[[Oracle administration|Back to Oracle Administration]]
