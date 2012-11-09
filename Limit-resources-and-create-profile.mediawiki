@@ -19,14 +19,17 @@ Script modified from [[http://askmeapps.blogspot.com/2008/06/sniped-sessions-sha
 
 # Echo the start time
 echo "Start time: " `date`
-export ORACLE_SID=$1
-sqlplus system/$2 @get_sniped_proc.sql
-for x in `cat kill_sniped_sessions.lst | grep "^[0-9][0-9]*\s[^a-z]"`
+
+rm ORACLE_HOME/kill_sniped_sessions.lst
+
+export ORACLE_HOME=/path/to/OracleDir
+export ORACLE_SID=sid_of_DB
+ORACLE_HOME/bin/sqlplus system/password @ORACLE_HOME/get_sniped_proc.sql
+for x in `cat ORACLE_HOME/kill_sniped_sessions.lst | grep "^[0-9][0-9]*\s[^a-z]"`
 do
         echo "killing pid:" $x
         kill -9 $x
 done
-rm kill_sniped_sessions.lst
 </pre>
 
 get_sniped_proc.sql
@@ -38,6 +41,15 @@ and s.status='SNIPED'
 order by p.spid;
 spool off
 QUIT
+</pre>
+
+ran 
+crontab -e
+
+Entered the following to run the script at 12am and 12pm everyday and email problems
+<pre>
+MAILTO="email@domain.com"
+0 0,12 * * * $ORACLE_HOME/kill_all_sniped_proc.sh 2>&1 >> /var/log/ora_snip_proc_cleanup.log
 </pre>
 
 [[Oracle administration|Back to Oracle Administration]]
