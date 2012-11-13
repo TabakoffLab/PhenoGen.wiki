@@ -1,5 +1,6 @@
 # /AppRoot/R_src/.Rprofile
-Change the following lines at the begining of the file if installed to a different location
+## Rename .Rprofile.example -> .Rprofile
+## Change the following lines at the begining of the file if installed to a different location
 <pre>
    #
    # Change the following two lines to customize for your environment
