@@ -8,6 +8,7 @@ There are a number of steps required to setup the site.
 ##[[AffyPowerTools]]
 ##[[Install Ensembl Perl API]]
 ##[[Insall Circos]]
+##[[Install MEME]]
 # Download and install additional datafiles
 ## Affy Power Tools Probeset Files
 ## [[Create Directories]]
