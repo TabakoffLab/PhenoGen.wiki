@@ -12,3 +12,5 @@ sqlplus "/as sysdba"
 startup
 exit
 </pre>
+
+[[Oracle administration|Go back to Oracle Administration]]
