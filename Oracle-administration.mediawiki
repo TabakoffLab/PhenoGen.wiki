@@ -10,6 +10,8 @@
 # to define the editor as vi: within sql type
  define _editor=vi
 
+# [[Startup after a complete shutdown]]
+
 
 
 [[Database Administration|Go back to Database Administration]]
