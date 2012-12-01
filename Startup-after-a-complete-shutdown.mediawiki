@@ -1,0 +1,14 @@
+# login as oracle
+# startup listener
+<pre>
+lsnrctl start
+</pre>
+
+# Startup each instance using
+
+<pre>
+export ORACLE_SID=dev,test, or prod
+sqlplus "/as sysdba"
+startup
+exit
+</pre>
