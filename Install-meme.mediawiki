@@ -1,0 +1,42 @@
+MEME needs to be downloaded and compiled.  It is not checked in.
+
+Current version used is 4.9.0 patch 2.
+
+Download from [http://meme.nbcr.net/meme/intro.html Meme Website]
+
+To compile and install/configure:
+
+# Unzip into /PhenoGen/perl/MEME/memeInst
+# Download patches for version installed
+# Run patches
+<pre>
+patch -p1 -i patch_4.9.0_1
+patch -p1 -i patch_4.9.0_2
+</pre>
+# Run
+<pre>
+./configure --prefix=/usr/share/tomcat/webapps/PhenoGen/perl/MEME/meme490 --with-url=http://meme.nbcr.net/meme 
+</pre>
+This installs it to the default location where Phenogen expects it.  If using meme### other than 490 will need to change the path used for meme to reflect that.  Just /src/.../tools/Promotor/AsyncMeme.java there is a memeDir variable where this is hard coded.
+
+# Run
+Default:
+<pre>
+make
+make test
+make install
+</pre>
+
+on Fedora 12(test(Don't forget to change the path below PhenoGenTEST) and prod):
+<pre>
+cd memeInst
+autoreconf -i -f
+./configure --prefix=/usr/share/tomcat/webapps/PhenoGen/perl/MEME/meme490 --with-url=http://meme.nbcr.net/meme
+make
+make test
+make install
+</pre>
+
+That should install the application to the right location.  /perl/MEME/meme###
+
+[[Installation|Back to Installation]]
