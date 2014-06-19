@@ -22,3 +22,6 @@ XML
 gdata
 gplots
 corpcor
+h5r *see specific command below it's more difficult with the hdf5 dependency.
+
+ install.packages('h5r',configure.args="--with-hdf5=/usr/local/hdf5/")
