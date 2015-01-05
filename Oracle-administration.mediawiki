@@ -5,6 +5,7 @@
 # [[tnsnames.ora file]]
 # [[Check Connection Number and Source|Check Connection Number and Source(Fix max connections exceeded)]]
 # [[Limit Resources and create Profile and kill processes]]
+# [[Setup DB Pool Connection User]]
 # to check uptime:
  select instance_name, startup_time from v$instance
 # to define the editor as vi: within sql type
