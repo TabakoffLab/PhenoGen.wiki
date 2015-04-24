@@ -2,6 +2,7 @@
 
 * [[Database Update Procedures]]
 * [[Code Update Procedures]]
+* [[Create Browser Files and WGCNA files]]
 * [[Perl Module Updates]]
 * [[R Module Updates]]
 * [[Release Testing]]
